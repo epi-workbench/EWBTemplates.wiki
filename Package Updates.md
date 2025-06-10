@@ -1,36 +1,37 @@
-This page is **not** intended to be a "how to" guide for creating R packages. For that, see [Hadley's R Packages book](https://r-pkgs.org/) or my [R Notes](https://brad-cannell.github.io/r_notes/my-package-notes.html). This page is about what happens on the GitHub side after you've created a repository for the project.
+This page is **not** intended to be a "how to" guide for creating R packages. For that, see [Hadley's R Packages book](https://r-pkgs.org/) or my [R Notes](https://brad-cannell.github.io/r_notes/my-package-notes.html).
 
 # Page contents
 
--   [Projects](#projects)
+-   [Package update instructions](#package-update-instructions)
+-   [Creating Quarto template files](#creating-quarto-template-files)    
+-   [RStudio addins](#rstudio-addins)    
+-   [Issues](#issues)
 
-# Projects {#projects}
+# Package update instructions
 
-1.  Add to the [Development Projects](https://github.com/orgs/brad-cannell/projects/25/views/1) project.
+After you make changes to the `EWBTemplates` package:
 
-2.  Add to the [R Package Development](https://github.com/orgs/brad-cannell/projects/7/views/1) project.
+* Save your changes
+* Update the package documentation using `devtools::document()`
+* Run build checks using `devtools::check()`
+* Build the package using `devtools::build()`
 
-3.  An individual package project.
+[See R Notes on packages](https://brad-cannell.github.io/r_notes_quarto/chapters/packages_quick_start/packages_quick_start.html) for more information.
 
-## The Development Projects project
+[Top](#top)
 
-Here is a link to the [Development Projects](https://github.com/orgs/brad-cannell/projects/25/views/1) project.
+# Creating Quarto template files
 
-Here is what what use it for.
+This section contains notes on adding Quarto template files to the `EWBTemplates` package. 
 
-Here is a template for the card you add to the board. **Need to add**
+* As of this writing, there isn't a way to add a qmd template to RStudio's `New Quarto Document` dialogue box the way you can with Rmd documents.
+* Following the advice on this [blog post](https://spencerschien.info/post/r_for_nonprofits/quarto_template/), I was able to create a qmd template file. 
+* The catch is you also have to write a function to load the template file. For example, to load the coding lesson template file, I have to submit `EWBTemplates::new_quarto_lesson_coding()` to the console.
+* I was also able to create an addin for the function using [these instructions](https://rstudio.github.io/rstudioaddins/#:~:text=If%20you%20want%20to%20create,at%20inst%2Frstudio%2Faddins.)
 
-## The R Package Development project
+# RStudio addins
 
-Here is a link to the [R Package Development](https://github.com/orgs/brad-cannell/projects/7/views/1) project.
-
-Here is a template for the card you add to the board. **Need to add**
-
-## Individual package projects
-
-It doesn't make sense to create a GitHub project for every R package you create. Some of them aren't that complex or involved. Additionally, you can always create one later if it seems like a good idea.
-
-1.  Here is a link to an [R package template project](https://github.com/orgs/brad-cannell/projects/18/views/1).
+Additionally, this package contains **RStudio addins** to make loading template files even easier. The code for the addins are located in `inst/extdata`, `inst/rstudio`, and `R/`.
 
 [Top](#top)
 
@@ -51,11 +52,5 @@ Here is a template for issue labels, descriptions, and colors.
 | quick            | These tasks may not be the most critical, but they should all be pretty quick. | #e4e669 | Potentially good for triage. Let's get these knocked out and move on. |
 | question         | General questions - not an issue/task                                          | #d876e3 |                                                                       |
 | future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
-
-**2023-08-01**: I'm completing this in a little bit of a hurry, so I can't document this as well as I'd like.
-
--   These labels only exist in this form in [codebookr](https://github.com/brad-cannell/codebookr/labels) and [compare.file.directories](https://github.com/brad-cannell/compare.file.directories). I didn't have time to change the others.
-
--   You may want to create a function in your [templates](https://github.com/brad-cannell/templates) package that sets the issue labels automatically. See an example in the [Quilt](https://pkgs.rstudio.com/quillt/reference/use_quillt_github_labels.html) package.
 
 [Top](#top)

@@ -3,11 +3,12 @@
 # EWBTemplates Wiki
 
 * [[Home]]
+* [[Wiki Maintenance]]   
 
-## Templates
+## EWB Sytle Guides
 
-* [[Wiki Template]]   
-* [[R Package Template]]
-* [[Research Projects Template]]
-* [[Course Template]]
-* [[Website Template]]
+* [[]]
+
+## EWBTemplates Package
+
+* [[Package Updates]]   

@@ -1,12 +1,12 @@
-This is a little bit of a "how to" guide for making Wikis on GitHub.
+This page contains guidance for updating and maintaining the `EWBTemplates` wiki.
 
 # Page contents
 
--   [Example wikis](#example-wikis)
+-   [Quick start](#quick-start)
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
 -   [Wiki headings](#wiki-headings)
 -   [Creating new wiki pages](#creating-new-Wiki-pages)
--   [Table of contents](#table-of-contents)
+-   [Page contents](#page-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 -   [Links](#links)
@@ -28,12 +28,6 @@ Some content
 
 [Top](#top)
 ```
-
-[Top](#top)
-
-# Example wikis
-
--   [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki)
 
 [Top](#top)
 
@@ -71,7 +65,7 @@ On GitHub,
 
 -   The first header displayed (e.g., "Home") comes from the .qmd/.md file name (e.g., `Home.qmd`).
 
--   The second header displayed (e.g., "Welcome to the Test Quarto Book wiki!") comes from title in the yaml header of the the .qmd file name. For example, `title: "Welcome to the Test Quarto Book wiki!"`. **Often, we won't want to add a title to the Quarto file. It isn't required and it creates a weird "second" page title.**
+-   The second header displayed (e.g., "Welcome to the wiki!") comes from title in the yaml header of the the .qmd file name. For example, `title: "Welcome to the Test Quarto Book wiki!"`. **Often, we won't want to add a title to the Quarto file. It isn't required and it creates a weird "second" page title.**
 
 -   The remaining headers come from headers embedded in the .qmd document. For example, `# Wiki headers`.
 
@@ -99,22 +93,23 @@ On GitHub,
 
 [Top](#top)
 
-# Table of contents
+# Page contents
 
-I think I should call these sections `Page contents` instead `Table of contents`. The sidebar is already the main table of contents. 
+The `Page contents` section serves as a miniature `Table of contents` for the current page. The sidebar is serves as the main table of contents for the wiki overall. 
 
 Here is what the markdown for the `Page contents` section of this page looked like at the time of this writing:
 
 ``` markdown
 # Page contents
 
--   [Example wikis](#example-wikis)
+-   [Quick start](#quick-start)
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
 -   [Wiki headings](#wiki-headings)
 -   [Creating new wiki pages](#creating-new-Wiki-pages)
--   [Table of contents](#table-of-contents)
+-   [Page contents](#page-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
+-   [Links](#links)
 ```
 
 [Top](#top)
@@ -162,7 +157,7 @@ You can also look at the `_Footer.md` file for this wiki.
 
 # Links
 
-Here are some notes creating links in the wiki.
+Here are some notes about creating links in the wiki.
 
 ## External links
 
@@ -179,23 +174,10 @@ Here is a link to [R for Epidemiology](https://www.r4epi.com)
 You can link to a section header within a page using the following syntax.
 
 ```{markdown}
-[Displayed text](#section-header-name)
+[Section header name](#section-header-name)
 ```
 
 When using the above syntax, start with the pound symbol, use every word in the section header, each word must start with a lowercase letter, and each word must be separated with a dash. If there are punctuation symbols in the section header, just ignore them in the link.
-
-**NOTE: THIS METHOD DOESN'T WORK. Just leaving it for posterity.** Alternatively, you can add a section id behind the section name and use it to create a link. For example, we could write the `My file structure` section header like this.
-
-```{markdown}
-# My file structure {#files}
-```
-
-And then link to it like this.
-
-
-```{markdown}
-[link to the file structure section](#files)
-```
 
 ## Wiki page links
 
