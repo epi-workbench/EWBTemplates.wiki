@@ -5,7 +5,7 @@ This document is a reference for writing and formatting the markdown portion of 
 -   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
 -   [Tone](#tone)
 -   [Formatting](#formatting)
--   [Callout Boxes](#callout-boxes)
+-   [Using Callout Boxes](#using-callout-boxes)
 
 # TL;DR – Quick Code Block Reference
 
@@ -171,7 +171,7 @@ Click on the *Insert* tab, the **Insert** tab, or <ins>Insert</ins> tab
 
 ------------------------------------------------------------------------
 
-# Callout Boxes
+# Using Callout Boxes
 
 Use callout boxes to break up dense content, draw attention to specific points, or guide learners through key insights. Keep callout box usage and formatting consistent across lessons to maintain readability and cohesion. Each callout type serves a different instructional purpose. Below are examples and guidelines for when to use each one.
 
