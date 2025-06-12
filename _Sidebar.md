@@ -9,6 +9,7 @@
 
 * [[Code Blocks]]
 * [[Hints]]
+* [[Markdown and Callout Boxes]]
 
 ## EWBTemplates Package
 
