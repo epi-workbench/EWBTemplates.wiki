@@ -7,7 +7,8 @@
 
 ## EWB Sytle Guides
 
-* [[Coding Exercises and Hints]]
+* [[Code Blocks]]
+* [[Hints]]
 
 ## EWBTemplates Package
 
