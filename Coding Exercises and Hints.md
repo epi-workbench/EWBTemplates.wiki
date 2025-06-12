@@ -1,3 +1,6 @@
+> [!WARNING]  
+> 2025-06-12: This page needs to be updated to reflect the switch from `testwhat` to `testthat`. However, the process isn't solidified yet.
+
 🔴 2025-06-12: This page needs to be updated to reflect the switch from `testwhat` to `testthat`. However, the process isn't solidified yet.
 
 This page explains how to structure your lesson using specific markers and code block conventions. Following these instructions will ensure that our system correctly extracts tests, solutions, hidden code, initial code, and more.
@@ -7,6 +10,7 @@ This guide provides instructions on how to write **solution blocks**, **test blo
 # Page contents
 
 -   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
+-   [Examples](#examples)
 
 # 👀 TL;DR – Quick Code Block Reference
 
@@ -271,6 +275,8 @@ In many cases, the best alternative is to generate the desired output in a separ
 7.  Add **Hints** below relevant code blocks using the `<!-- HINT: -->` format.
 
 By following these conventions, your markdown files will be well-structured and easy to parse.
+
+[Top](#top)
 
 # 💡 Hints
 
