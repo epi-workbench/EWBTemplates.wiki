@@ -1,4 +1,4 @@
-Welcome to the EWBTemplates Wiki!
+The **EWBTemplates Wiki** is the definitive reference for creating and maintaining Epi-Workbench courses. It curates the platform’s canonical templates, style conventions, and code examples. These resources cover markdown formatting, callout boxes, hint syntax, code-block patterns, and techniques for checking learner submissions. The wiki also links to the package's changelog ([NEWS.md](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)), allowing authors to track package and platform updates that could affect existing content. Together, these resources promote consistent, high-quality, learner-centred materials across the entire Epi-Workbench ecosystem.
 
 # Page contents
 
