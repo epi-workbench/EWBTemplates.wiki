@@ -2,16 +2,16 @@ This page contains guidance for updating and maintaining the `EWBTemplates` wiki
 
 # Page contents
 
--   [Quick start](#quick-start)
--   [Cloning the wiki locally](#cloning-the-wiki-locally)
--   [Wiki headings](#wiki-headings)
--   [Creating new wiki pages](#creating-new-Wiki-pages)
--   [Page contents](#page-contents)
+-   [Quick Start](#quick-start)
+-   [Cloning the Wiki Locally](#cloning-the-wiki-locally)
+-   [Wiki Headings](#wiki-headings)
+-   [Creating New Wiki Pages](#creating-new-Wiki-pages)
+-   [Page Contents](#page-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 -   [Links](#links)
 
-# Quick start
+# Quick Start
 
 Here is some code you can copy and paste to quickly create a wiki page. This assumes that you have opened a new text file in RStudio and will save it as a .md file with the name you want to appear in the sidebar.
 
@@ -31,7 +31,7 @@ Some content
 
 [Top](#top)
 
-# Cloning the wiki locally
+# Cloning the Wiki Locally
 
 If we don't *need* to clone the wiki locally, then it we may not want to. Cloning it locally does give you some added functionality (e.g., more control over the sidebar, easier to add graphics, easier to track versions), but that additional functionality comes with some additional overhead to maintain (i.e., commit, push, pull).
 
@@ -57,7 +57,7 @@ To clone the wiki locally
 
 [Top](#top)
 
-# Wiki headings
+# Wiki Headings
 
 This section assumes that the wiki has been cloned to the local computer and is being edited there.
 
@@ -71,7 +71,7 @@ On GitHub,
 
 [Top](#top)
 
-# Creating new Wiki pages
+# Creating New Wiki Pages
 
 1.  We typically want to create new pages as .md files. However, if you need rendered code to appear on your wiki page, which is actually pretty rare, then create the wiki page using a .qmd document. All that needs to be in the yaml header at the top of the .qmd file is `format: gfm`. You should also add this comment to line 5 of the .qmd document: `<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->`.
 
@@ -93,7 +93,7 @@ On GitHub,
 
 [Top](#top)
 
-# Page contents
+# Page Contents
 
 The `Page contents` section serves as a miniature `Table of contents` for the current page. The sidebar is serves as the main table of contents for the wiki overall. 
 
