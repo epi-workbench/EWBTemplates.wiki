@@ -8,9 +8,9 @@ This guide provides instructions on how to write **solution blocks**, **test blo
 # Page contents
 
 -   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
--   [Examples](#📚-examples)
+-   [Examples](#examples)
 
-# 👀 TL;DR – Quick Code Block Reference
+# TL;DR – Quick Code Block Reference
 
 In general, the types of code blocks used by the EWB platform include:
 
@@ -57,7 +57,7 @@ In general, the types of code blocks used by the EWB platform include:
     
 [Top](#top)
 
-# 📚 Examples
+# Examples
 
 ## Initial code block
 
