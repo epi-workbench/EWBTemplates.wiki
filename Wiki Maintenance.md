@@ -10,6 +10,7 @@ This page contains guidance for updating and maintaining the `EWBTemplates` wiki
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 -   [Links](#links)
+-   [Callout Boxes](#callout-boxes)
 
 # Quick Start
 
@@ -198,5 +199,45 @@ To add a link to another wiki page using descriptive text, use this syntax.
 ```
 
 [[Link to the home page|Home]]
+
+[Top](#top)
+
+# Callout boxes
+
+Here is an example of all 5 types of callout boxes that work with GitHub wiki pages as of this writing. The examples are taken from this [discussion post](https://github.com/orgs/community/discussions/16925).
+
+```{markdown}
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
+```
+
+**Here is how they are displayed:**
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
 
 [Top](#top)
