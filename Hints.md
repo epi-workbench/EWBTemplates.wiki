@@ -1,6 +1,6 @@
 # Page contents
 
--   [Syntax](#tldr–quick-code-block-reference)
+-   [Syntax](#syntax)
 -   [Hint Titles](#hint-titles)
 -   [KP Deductions](#kp-deductions)
 -   [Writing Helpful Hints](#writing-helpful-hints)
