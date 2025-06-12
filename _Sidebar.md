@@ -15,3 +15,4 @@
 ## EWBTemplates Package
 
 * [[Package Updates]]   
+* [EWBTempates News](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)
