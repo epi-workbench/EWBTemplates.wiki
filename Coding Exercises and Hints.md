@@ -1,10 +1,12 @@
-# Creating Test, Solution, and Other Code Blocks in Markdown
+🔴 2025-06-12: This page needs to be updated to reflect the switch from `testwhat` to `testthat`. However, the process isn't solidified yet.
 
-Welcome to the lesson creation course.
-This guide explains how to structure your lesson using specific markers and code block conventions.
-Following these instructions will ensure that our system correctly extracts tests, solutions, hidden code, initial code, and more.
+This page explains how to structure your lesson using specific markers and code block conventions. Following these instructions will ensure that our system correctly extracts tests, solutions, hidden code, initial code, and more.
 
-This guide provides instructions on how to write **test blocks**, **solution blocks**, **code blocks**, **hidden blocks**, and **hints** in markdown files using the new syntax.
+This guide provides instructions on how to write **solution blocks**, **test blocks**, **code blocks**, **hidden blocks**, and **hints** in markdown files using the required syntax.
+
+# Page contents
+
+-   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
 
 # 👀 TL;DR – Quick Code Block Reference
 
@@ -50,6 +52,8 @@ In general, the types of code blocks used by the EWB platform include:
 7.  **Results-only Code Blocks**
     -   Learners cannot view the code in these blocks, but they can see the output that results from running them.
     -   Results-only code blocks are not yet supported on the EWB platform.
+    
+[Top](#top)
 
 # 📚 Examples
 
