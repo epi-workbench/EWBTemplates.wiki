@@ -1,5 +1,3 @@
-
-
 # Creating Test, Solution, and Other Code Blocks in Markdown
 
 Welcome to the lesson creation course.
