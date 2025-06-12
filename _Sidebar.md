@@ -10,6 +10,7 @@
 * [[Code Blocks]]
 * [[Hints]]
 * [[Markdown and Callout Boxes]]
+* [[Writing Test Feedback]]
 
 ## EWBTemplates Package
 
