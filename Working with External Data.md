@@ -21,11 +21,11 @@ Doing so creates a unique file URL such as `https://dev.epi-workbench.com/instru
 
 Learners can obtain datasets in two ways:
 
-1. **Sidebar download**: Any file added with the *Lesson File Uploader* appears automatically in the **Lesson Files** library.
+1. **Sidebar download**: Any file added with the *Lesson File Uploader* appears automatically in the **Lesson Files** library.   
 
 ![Screenshot of the lesson files pane](Lesson Files.png)
 
-2. **Explicit link**: Use the full URL returned after upload:
+2. **Explicit link**: Use the full URL returned after upload:   
 
 ```markdown
 [Download dataset x](https://dev.epi-workbench.com/instructor/download/media/7b1b7f48-eabc-48c3-8eac-5ce9b8435ef3)
