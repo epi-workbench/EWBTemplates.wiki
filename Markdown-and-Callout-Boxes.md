@@ -260,7 +260,7 @@ Avoid collapsible callouts when:
 > If working locally, we can install packages using `install.packages("package-name")` in the R console.
 ```
 
-<img width="1021" alt="Screenshot of the note callout box" src="https://github.com/user-attachments/assets/61bb4e14-5367-4b8d-8968-05c70bbfe94d" />
+[[Screenshot_note.png|"Screenshot of the note callout box"]]
 
 ### Tip
 
