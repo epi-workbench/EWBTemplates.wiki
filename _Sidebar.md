@@ -12,7 +12,7 @@
 * [[Writing Test Feedback]]
 * [[Markdown and Callout Boxes]]
 * [[Images and Media]]
-* [[Datasets]]
+* [[Working with External Data]]
 
 ## EWBTemplates Package
 
