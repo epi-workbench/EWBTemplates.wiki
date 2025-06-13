@@ -11,7 +11,7 @@
 * [[Hints]]
 * [[Writing Test Feedback]]
 * [[Markdown and Callout Boxes]]
-* [[Images and Other Media]]
+* [[Images and Media]]
 * [[Datasets]]
 
 ## EWBTemplates Package
