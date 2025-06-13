@@ -1,6 +1,6 @@
 This document is a reference for writing and formatting the markdown portion of EWB exercises. There are separate documents about writing and formatting code blocks and hints, and `testthat` tests.
 
-# Page contents
+# Page Contents
 
 -   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
 -   [Tone](#tone)

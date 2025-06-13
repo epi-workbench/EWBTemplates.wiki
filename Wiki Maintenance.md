@@ -1,6 +1,6 @@
 This page contains guidance for updating and maintaining the `EWBTemplates` wiki.
 
-# Page contents
+# Page Contents
 
 -   [Quick Start](#quick-start)
 -   [Cloning the Wiki Locally](#cloning-the-wiki-locally)
@@ -19,7 +19,7 @@ Here is some code you can copy and paste to quickly create a wiki page. This ass
 ``` markdown
 A quick overview of what this page is about.
 
-# Page contents
+# Page Contents
 
 -   [Section 1](#section-1)
 

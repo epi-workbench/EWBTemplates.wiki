@@ -5,7 +5,7 @@ This page explains how to structure your lesson using specific markers and code 
 
 This guide provides instructions on how to write **solution blocks**, **test blocks**, **code blocks**, **hidden blocks**, and **hints** in markdown files using the required syntax.
 
-# Page contents
+# Page Contents
 
 -   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
 -   [Examples](#examples)

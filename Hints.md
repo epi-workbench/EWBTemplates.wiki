@@ -1,4 +1,4 @@
-# Page contents
+# Page Contents
 
 -   [Syntax](#syntax)
 -   [Hint Titles](#hint-titles)

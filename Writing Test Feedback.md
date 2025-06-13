@@ -6,7 +6,7 @@
 
 This page is a reference for writing `testthat` tests for Epi-Workbench coding exercises. It is not intended to comprehensively document the `testthat` package. For full documentation, see `testthat` [documentation](https://testthat.r-lib.org/).
 
-# Page contents
+# Page Contents
 
 -   [Test Feedback Message Style Guide](#test-feedback-message-style-guide)
 -   [Examples of Feedback Messages](#examples-of-feedback-messages)
