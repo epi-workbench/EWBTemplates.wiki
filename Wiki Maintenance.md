@@ -10,6 +10,7 @@ This page contains guidance for updating and maintaining the `EWBTemplates` wiki
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 -   [Links](#links)
+-   [Images](#images)
 -   [Callout Boxes](#callout-boxes)
 
 # Quick Start
@@ -199,6 +200,38 @@ To add a link to another wiki page using descriptive text, use this syntax.
 ```
 
 [[Link to the home page|Home]]
+
+[Top](#top)
+
+# Images
+
+Here is the syntax for adding images to GitHub wiki pages.
+
+Unfortunately, the standard markdown syntax (i.e., `![Alt Text](image.png)`) doesn't reliably work.
+
+## Standard markdown syntax
+
+```{markdown}
+![Alt Text](img/EPI-Workbench_Dark_Blue.jpg)
+```
+
+![Alt Text](img/EPI-Workbench_Dark_Blue.jpg)
+
+## HTML img tag
+
+```{markdown}
+<img alt="Screenshot of the tip callout box" src="img/EPI-Workbench_Dark_Blue.jpg" />
+```
+
+<img alt="Screenshot of the tip callout box" src="img/EPI-Workbench_Dark_Blue.jpg" />
+
+## GitHub markup syntax
+
+```{markdown}
+[[img/EPI-Workbench_Dark_Blue.jpg|"Screenshot of the tip callout box"]]
+```
+
+[[img/EPI-Workbench_Dark_Blue.jpg|"Screenshot of the tip callout box"]]
 
 [Top](#top)
 
