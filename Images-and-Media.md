@@ -14,11 +14,11 @@ There are two ways to upload files onto the Epi-Workbench platform:
 
 1. The **Media Files** button located in the `Lesson Content` tab of the `Lesson Edit` page.
 
-<img width="1268" alt="Screenshot of the Media Files Button" src="https://github.com/user-attachments/assets/86d164b2-b3b1-4f15-8236-e4f9bb836720" />
+[[img/Media Files Button.png|"Screenshot of the Media Files Button"]]
 
 2. The `Lesson File Uploader` button on the `Course Builder` page.
 
-<img width="779" alt="Screenshot of the Lesson File Uploader button" src="https://github.com/user-attachments/assets/f8062986-cf24-41a7-97e9-7bacaa5ccbb5" />
+[[img/Lesson File Uploader.png|"Screenshot of the Lesson File Uploader button"]]
 
 | Purpose | Button & Location | Side-bar visibility |
 |---------|-------------------|---------------------|
