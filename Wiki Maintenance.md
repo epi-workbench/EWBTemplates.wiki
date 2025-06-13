@@ -205,14 +205,14 @@ To add a link to another wiki page using descriptive text, use this syntax.
 
 # Images
 
-Here is the syntax for adding images to GitHub wiki pages.
+This section outlines the syntax for adding images to GitHub wiki pages.
 
-Unfortunately, the standard markdown syntax (i.e., `![Alt Text](image.png)`) doesn't reliably work.
+Unfortunately, the standard markdown syntax (i.e., `![Alt Text](image.png)`) doesn't always reliably work. Below, we provide some exaples of alternative syntax.
 
 ## Standard markdown syntax
 
 ```{markdown}
-![Alt Text](img/EPI-Workbench_Dark_Blue.jpg)
+![Screenshot of the tip callout box](img/EPI-Workbench_Dark_Blue.jpg)
 ```
 
 ![Alt Text](img/EPI-Workbench_Dark_Blue.jpg)
