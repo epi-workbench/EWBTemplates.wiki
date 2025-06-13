@@ -9,8 +9,10 @@
 
 * [[Code Blocks]]
 * [[Hints]]
-* [[Markdown and Callout Boxes]]
 * [[Writing Test Feedback]]
+* [[Markdown and Callout Boxes]]
+* [[Images and Other Media]]
+* [[Datasets]]
 
 ## EWBTemplates Package
 
