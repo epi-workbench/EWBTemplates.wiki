@@ -1,4 +1,4 @@
-Welcome — this quick reference walks through straightforward ways to add images and other media files to Epi‑Workbench lessons, bringing each topic to life for learners.
+This quick reference walks through straightforward ways to add images and other media files to Epi‑Workbench lessons, bringing each topic to life for learners.
 
 # Page Contents
 
