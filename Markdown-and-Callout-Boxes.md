@@ -269,7 +269,7 @@ Avoid collapsible callouts when:
 > Try also running: `print(form_20)`
 ```
 
-<img width="1017" alt="Screenshot of the tip callout box" src="https://github.com/user-attachments/assets/aaf5341f-3425-4e8a-912b-476484f9a064" />
+[[img/Screenshot_tip.png|"Screenshot of the tip callout box"]]
 
 ### Check (Collapsible)
 
@@ -284,9 +284,9 @@ print(mtcars)
 > The data frame should contain 32 rows and 11 columns.
 ````
 
-<img width="1020" alt="Screenshot of the check callout box - collapsed" src="https://github.com/user-attachments/assets/0e84a23b-9593-4f8b-b59c-c5ed75d7b188" />
+[[img/Screenshot_check_collapsed.png|"Screenshot of the check callout box - collapsed"]]
 
-<img width="1018" alt="Screenshot of the check callout box - expanded" src="https://github.com/user-attachments/assets/afd1ff16-7f35-4e42-a1ff-e0437e57aadf" />
+[[img/Screenshot_check_expanded.png|"Screenshot of the check callout box - expanded"]]
 
 ```         
 ## ✅ Quick check
@@ -297,9 +297,9 @@ How many rows and columns does the `alc_2` data frame have?
 > The `alc_2` data frame should contain 20 rows and 19 columns.
 ```
 
-<img width="1024" alt="Screenshot of the Click to Show callout box - collapsed" src="https://github.com/user-attachments/assets/8ba305e8-7111-4678-b471-d2ec1c544962" />
+[[img/Screenshot_click_to_show_collapsed.png|"Screenshot of the Click to Show callout box - collapsed"]]
 
-<img width="1020" alt="Screenshot of the Click to Show callout box - expanded" src="https://github.com/user-attachments/assets/f9aa7050-9b66-426c-a38a-b82ed6f9f4f3" />
+[[img/Screenshot_click_to_show_expanded.png|"Screenshot of the Click to Show callout box - expanded"]]
 
 ### Danger
 
@@ -308,7 +308,7 @@ How many rows and columns does the `alc_2` data frame have?
 > By definition, all columns in a data frame must have the same length (i.e., number of rows)...
 ```
 
-<img width="1017" alt="Screenshot of the danger callout box" src="https://github.com/user-attachments/assets/8ac0a7c0-840f-4584-971b-fadd758c2083" />
+[[img/Screenshot_danger.png|"Screenshot of the danger callout box"]]
 
 ### Quick Checks
 
