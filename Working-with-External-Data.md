@@ -1,4 +1,4 @@
-Welcome—this quick reference shows how to upload, share, and import datasets in Epi-Workbench lessons, making it easy for learners to explore real-world data right inside the platform.
+This quick reference shows how to upload, share, and import datasets in Epi-Workbench lessons, making it easy for learners to explore real-world data right inside the platform.
 
 # Page Contents
 - [Uploading Datasets](#uploading-datasets)
