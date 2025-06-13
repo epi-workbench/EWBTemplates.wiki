@@ -1,3 +1,5 @@
+This page distills best practices for crafting learner-friendly hints in Epi-Workbench coding exercises. It outlines the hint-block syntax, clarifies Knowledge Point deductions, and offers guidance on titles, question-based nudges, and solution reveals. By adopting these conventions, hints strike the right balance between support and challenge, keeping learners motivated while safeguarding the discovery process.
+
 # Page Contents
 
 -   [Syntax](#syntax)
