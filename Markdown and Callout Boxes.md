@@ -50,6 +50,10 @@ Use these conventions across all Epi-Workbench coding exercises, labs, and culmi
 
 -   Wrap clickable UI elements in backticks: `Insert`, `Format Cells`
 
+## External Links
+
+-   Use standard Markdown syntax—`[descriptive text](https://example.com)` — with clear, meaningful anchor text (e.g., “CDC Data Portal”), not bare URLs or generic phrases such as “click here.” Always include the full `https://` URL so the link remains portable across platforms.
+
 ## Callout Boxes
 
 -   Use callout boxes to break up content and highlight important points
