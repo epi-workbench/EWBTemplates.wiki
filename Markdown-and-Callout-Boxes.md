@@ -261,6 +261,14 @@ Avoid collapsible callouts when:
 ```
 <img width="1021" alt="Screenshot of the note callout box" src="https://github.com/user-attachments/assets/61bb4e14-5367-4b8d-8968-05c70bbfe94d" />
 
+Test
+
+![Screenshot of the note callout box](screenshot_note.png)
+
+Test 2
+
+[[screenshot_note.png|"Screenshot of the note callout box"]]
+
 ### Tip
 
 ``` markdown
