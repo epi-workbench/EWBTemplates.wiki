@@ -7,12 +7,12 @@
 
 ## EWB Sytle Guides
 
-* [[Code Blocks]]
-* [[Hints]]
-* [[Writing Test Feedback]]
 * [[Markdown and Callout Boxes]]
 * [[Images and Media]]
 * [[Working with External Data]]
+* [[Code Blocks]]
+* [[Writing Test Feedback]]
+* [[Hints]]
 
 ## EWBTemplates Package
 
