@@ -51,7 +51,14 @@ In general, the types of code blocks used by the EWB platform include:
     -   Therefore, verbatim code blocks never generate results.
     -   To create a verbatim code block, wrap a exercise code block with four backticks and the name of the programming language *without* curly braces.
     -   Example verbatim code block: \`\`\`\``r`
-7.  **Results-only Code Blocks**
+7.  **Noeval Code Blocks**
+    -   Noeval code blocks are visible to learners and can be executed.
+    -   They are **not checked for correctness**, and therefore **do not prevent learners from moving on in the lesson**.
+    -   Useful for showing code that is expected to produce an error (e.g., to teach error handling).
+    -   Can serve as a flexible alternative to verbatim code blocks, allowing learners to experiment with editable examples.
+    -   Use the `type=noeval` code block option in the header.
+    -   Example code block header: `{r, type=noeval}`.
+8.  **Results-only Code Blocks**
     -   Learners cannot view the code in these blocks, but they can see the output that results from running them.
     -   Results-only code blocks are not yet supported on the EWB platform.
     
@@ -206,6 +213,24 @@ Verbatim code blocks are used to display example code to learners for instructio
 mean(c(1, 2, 3))
 ```
 ````
+
+## Noeval code blocks
+
+Noeval code blocks are a flexible tool for teaching code that may not run successfully. These blocks are visible to learners and can be executed like any other code block, but they are **not checked for correctness**, and therefore **do not prevent learners from moving on in the lesson.**
+
+```{r, type=noeval}
+# R is a case-sensitive language
+# The code below will return an error
+x <- 2
+X
+```
+
+### ✅ Use cases
+
+- Teaching learners how to identify and fix errors
+- Demonstrating edge cases or bad inputs
+- Providing sandbox-like spaces for experimentation
+- Serving as a more flexible alternative to verbatim code blocks
 
 ## Results-only code blocks
 
