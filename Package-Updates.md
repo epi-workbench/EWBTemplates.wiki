@@ -14,6 +14,8 @@ After you make changes to the `EWBTemplates` package:
 * Save your changes
 * Update the package documentation using `devtools::document()`
 * Run build checks using `devtools::check()`
+* Update the package version number in the `DESCRIPTION` file.
+* Update `news.md`
 * Build the package using `devtools::build()`
 
 [See R Notes on packages](https://brad-cannell.github.io/r_notes_quarto/chapters/packages_quick_start/packages_quick_start.html) for more information.
