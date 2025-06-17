@@ -2,19 +2,19 @@ This page is **not** intended to be a "how to" guide for creating R packages. Fo
 
 # Page Contents
 
--   [Package update instructions](#package-update-instructions)
--   [Creating Quarto template files](#creating-quarto-template-files)    
--   [RStudio addins](#rstudio-addins)    
+-   [Package Update Instructions](#package-update-instructions)
+-   [Creating Quarto Template Files](#creating-quarto-template-files)    
+-   [RStudio Addins](#rstudio-addins)    
 -   [Issues](#issues)
 
-# Package update instructions
+# Package Update Instructions
 
 After you make changes to the `EWBTemplates` package:
 
 * Save your changes
 * Update the package documentation using `devtools::document()`
 * Run build checks using `devtools::check()`
-* Update the package version number in the `DESCRIPTION` file.
+* Update the package version number in the `DESCRIPTION` file
 * Update `news.md`
 * Build the package using `devtools::build()`
 
@@ -22,18 +22,36 @@ After you make changes to the `EWBTemplates` package:
 
 [Top](#top)
 
-# Creating Quarto template files
+# Creating Quarto Template Files
 
 This section contains notes on adding Quarto template files to the `EWBTemplates` package. 
 
 * As of this writing, there isn't a way to add a qmd template to RStudio's `New Quarto Document` dialogue box the way you can with Rmd documents.
-* Following the advice on this [blog post](https://spencerschien.info/post/r_for_nonprofits/quarto_template/), I was able to create a qmd template file. 
-* The catch is you also have to write a function to load the template file. For example, to load the coding lesson template file, I have to submit `EWBTemplates::new_quarto_lesson_coding()` to the console.
-* I was also able to create an addin for the function using [these instructions](https://rstudio.github.io/rstudioaddins/#:~:text=If%20you%20want%20to%20create,at%20inst%2Frstudio%2Faddins.)
+* Following the advice on this [blog post](https://spencerschien.info/post/r_for_nonprofits/quarto_template/), we were able to create a qmd template file. 
+* The catch is that we also have to write a function to load the template file. For example, to load the coding lesson template file, we have to submit `EWBTemplates::new_quarto_lesson_coding()` to the console.
+* We were also able to create an addin for the function using [these instructions](https://rstudio.github.io/rstudioaddins/#:~:text=If%20you%20want%20to%20create,at%20inst%2Frstudio%2Faddins.).
 
-# RStudio addins
+## Quick instructions for creating new template files
+
+- Open `inst/extdata/_extensions/` and create a new folder for the template file.
+  - Give the folder the same name you will give the template file -- e.g., `lesson_coding`.
+- Inside the folder created above, add two files: 
+  1. `_extension.yml`: This file will contain metadata about the template file.
+  2. The template file -- e.g., `lesson_coding.qmd`.
+- Write a function for creating a copy of the template file and add it to the `R/` directory -- e.g., `new_quarto_lesson_coding.R`.
+- Write a unit test for the new function.
+- Optionally create an addin that runs the function above. See instructions below.
+- Complete all of the package update instructions listed at the top of the page.
+
+# RStudio Addins
 
 Additionally, this package contains **RStudio addins** to make loading template files even easier. The code for the addins are located in `inst/extdata`, `inst/rstudio`, and `R/`.
+
+## Quick instructions for creating new addins
+
+- Write the function you want to bind to an addin and add it to the `R/` directory -- e.g., `new_quarto_lesson_coding.R`.
+- Open `inst/extdata/rstudio/addins.dcf`. Add the metadata for the new addin.
+- Complete all of the package update instructions listed at the top of the page.
 
 [Top](#top)
 
