@@ -295,6 +295,7 @@ In many cases, the best alternative is to generate the desired output in a separ
 4.  Use **Test Code Blocks** (`{r,type=test}`) for SCTs.
 5.  Use **Hidden Code Blocks** (`{r,type=hide}`) for development and testing.
 6.  Use **Verbatim Code Blocks** (`r`) for display-only code.
+7.  Use **Noeval Code Blocks** (`{r, type=noeval}`) to let learners run code that doesn’t need to be checked for correctness.
 
 By following these conventions, your markdown files will be well-structured and easy to parse.
 
