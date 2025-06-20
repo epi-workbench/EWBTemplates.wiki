@@ -46,7 +46,7 @@ Hints provide supportive nudges that guide learners toward the solution without 
 -->
 ```
 
-## Preserving Line Breaks in Hints
+## Preserving line breaks in hints
 
 By default, line breaks (carriage returns) are stripped from code when displayed inside hint blocks. This can make longer or multi-line solutions difficult to read, especially in final `[TITLE=Solution]` blocks.
 
