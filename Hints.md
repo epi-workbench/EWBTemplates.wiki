@@ -46,6 +46,34 @@ Hints provide supportive nudges that guide learners toward the solution without 
 -->
 ```
 
+## Preserving Line Breaks in Hints
+
+By default, line breaks (carriage returns) are stripped from code when displayed inside hint blocks. This can make longer or multi-line solutions difficult to read, especially in final `[TITLE=Solution]` blocks.
+
+To preserve the original formatting and improve readability, wrap the code in triple backticks (<code>```</code>) inside the hint bullet. This will display the code in a fixed-width block with line breaks intact.
+
+❌ Without backticks (flattened display)
+```
+[TITLE=Solution, POINTS=100]
+tibble(mean   = mean(cd4_counts), median = median(cd4_counts), mode   = mode(cd4_counts), sd     = sd(cd4_counts), min    = min(cd4_counts), max    = max(cd4_counts))
+```
+
+✅ With backticks (preserves formatting)
+```
+[TITLE=Solution, POINTS=100]
+tibble(
+  mean = mean(cd4_counts),
+  median = median(cd4_counts),
+  mode = mode(cd4_counts),
+  sd = sd(cd4_counts),
+  min = min(cd4_counts),
+  max = max(cd4_counts)
+)
+```
+
+> [!TIP]
+> Use this formatting whenever the solution spans multiple lines, uses nested parentheses, or would otherwise be hard to follow in a single line.
+
 [Top](#top)
 
 # Hint Titles
