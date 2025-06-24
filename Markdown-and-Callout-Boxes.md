@@ -323,4 +323,17 @@ How many rows and columns does the `alc_1` data frame have?
 > The `alc_1` data frame should contain 50 rows and 19 columns.
 ```
 
+### Quotes
+
+To create a basic block quote, the typical `> quote` syntax won't work. Instead, we will need to type:
+
+``` markdown
+In their book [ModernDive](https://moderndive.com/1-getting-started.html#packages), Ismay and Kim offer this analogy:
+
+> [!quote] 
+> A good analogy for R packages is they are like apps you can download onto a mobile phone. So R is like a new mobile phone: while it has a certain amount of features when you use it for the first time, it doesn’t have everything. R packages are like the apps you can download onto your phone from Apple’s App Store or Android’s Google Play.
+```
+
+[[img/Screenshot_quote.png|"Screenshot of a block quote"]]
+
 [Top](#top)
