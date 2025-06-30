@@ -2,6 +2,7 @@
 
 ## EWB Sytle Guides
 
+* [[Home]]
 * [[Markdown and Callout Boxes]]
 * [[Images and Media]]
 * [[Working with External Data]]
@@ -17,5 +18,4 @@
 
 # EWBTemplates Wiki
 
-* [[Home]]
 * [[Wiki Maintenance]]  
