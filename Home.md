@@ -1,4 +1,12 @@
-The **EWBTemplates Wiki** is the definitive reference for creating and maintaining Epi-Workbench courses. It curates the platform’s canonical templates, style conventions, and code examples. These resources cover markdown formatting, callout boxes, hint syntax, code-block patterns, and techniques for checking learner submissions. The wiki also links to the package's changelog ([NEWS.md](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)), allowing authors to track package and platform updates that could affect existing content. Together, these resources promote consistent, high-quality, learner-centred materials across the entire Epi-Workbench ecosystem.
+The **EWBTemplates Wiki** is the definitive reference for creating and maintaining Epi-Workbench courses. It curates the platform’s canonical templates, style conventions, and code examples. These resources cover markdown formatting, callout boxes, hint syntax, code-block patterns, and techniques for checking learner submissions. The wiki also links to the package's changelog ([NEWS.md](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)), allowing authors to track package and platform updates that could affect existing content. Together, these resources promote consistent, high-quality, learner-centered materials across the entire Epi-Workbench ecosystem.
+
+> [!TIP] - Tip - Search the Wiki
+> - Take a look at this [GitHub Docs](https://docs.github.com/en/search-github/searching-on-github/searching-wikis) page for guidance on searching the wiki.
+> - Example: To search the wiki for information about creating a tip callout box:
+>   - Click in the search bar in the top-right corner of the page.
+>   - With `repo:epi-workbench/EWBTemplates` alredy included, type `tip callout` and click enter/return.
+>   - Click `Wikis` in the `Filter by` toolbar on the left side of the screen.
+>   - Click a result. Doing so will take you to the page with the result. It will not take you to the location of the result. Search for the term on the page using the browswers search feature (e.g., `command` + `F`) after navigating to the page with the result.
 
 # Page Contents
 
