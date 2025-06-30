@@ -39,6 +39,10 @@ Coding exercises are the primary mode of content delivery on Epi-Workbench. Thes
 
 COL quizzes are short, low-stakes assessments embedded throughout each course. They help learners quickly check their understanding of key concepts introduced in written lessons, videos, or coding exercises. Learners can take each quiz as many times as they like, promoting practice and confidence without penalty.
 
+> [!note]
+> **Quick Checks**
+> 2025-06-30: We are in the processes of developing the ability to embed quiz questions in markdown lessons. We are referring to them as "Quick Checks." When their desing and function are finalized, we will document them on the [[Quizzes]] page. And although they are not a lesson type, per se, we may also add them to this list.
+
 ### Lab Exercises
 
 Each course includes at least one lab exercise. Labs allow learners to apply multiple concepts from the course in a more comprehensive and realistic scenario. Labs provide structured guidance while offering more complexity than individual lessons, helping learners bridge the gap between theory and practice. Learners can complete each lab exercise as many times as they like, promoting practice and confidence without penalty.
