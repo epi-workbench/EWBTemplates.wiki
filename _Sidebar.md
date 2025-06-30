@@ -13,6 +13,7 @@
 * [[Code Blocks]]
 * [[Writing Test Feedback]]
 * [[Hints]]
+* [[Quizzes]]
 
 ## EWBTemplates Package
 
