@@ -17,3 +17,9 @@ Click the button that looks like a question mark inside of a circle. It's locate
 You have to write in feedback. Otherwise, it just says “Feedback”.
     - General feedback doesn’t appear to work right now, so it isn’t clear if individual question feedback trumps general feedback or not.
 - Document Embedded “Quick Check” quiz questions.
+
+## General feedback
+
+Great job! 🎉
+
+Not quite. Try again. You got this! 🤩
