@@ -7,10 +7,21 @@ The page contains information about quizzes on the EWB platform.
 
 -   [Creating Quizzes](#creating-quizzes)
 -   [Feedback](#feedback)
+-   [Question Types](#question-types)
 
 # Creating Quizzes
 
 Click the button that looks like a question mark inside of a circle. It's located on the course builder page to the right of each lesson.
+
+[Top](#top)
+
+# Question Types
+
+## True/False
+
+Use `True` and `False`. Not `TRUE` and `FALSE` or `true` and `false`.
+
+[Top](#top)
 
 # Feedback
 
@@ -23,3 +34,5 @@ You have to write in feedback. Otherwise, it just says “Feedback”.
 Great job! 🎉
 
 Not quite. Try again. You got this! 🤩
+
+[Top](#top)
