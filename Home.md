@@ -41,7 +41,11 @@ COL quizzes are short, low-stakes assessments embedded throughout each course. T
 
 > [!note]
 > **Quick Checks**   
-> 2025-06-30: We are in the processes of developing the ability to embed quiz questions in markdown lessons. We are referring to them as "Quick Checks." When their desing and function are finalized, we will document them on the [[Quizzes]] page. And although they are not a lesson type, per se, we may also add them to this list.
+> - 2025-06-30: We are in the processes of developing the ability to embed quiz questions in markdown lessons. We are referring to them as "Quick Checks." When their design and function are finalized, we will document them on the [[Quizzes]] page. And although they are not a lesson type, per se, we may also add them to this list.
+> - 2025-07-04: Just refer to embedded quiz questions as check on learning questions as well. In fact, we should try to use only embedded questions.
+
+> [!note]
+> Every EWB lesson should have a minimum of two and maximum of 5 COL questions.
 
 ### Lab Exercises
 
