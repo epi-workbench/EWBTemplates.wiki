@@ -12,29 +12,15 @@ Hints can be added below any code block using the following format:
 
 # Syntax
 
-``` html
-<!-- HINT:
-[POINTS=33]
-Hints provide supportive nudges that guide learners toward the solution without giving away the answer.
-
-[TITLE=Here is a Title, POINTS=33]
-- Hint titles should be brief and written in title case.
-
-[TITLE=Solution, POINTS=100]
-- The final hint will be the solution. It should remove the remainder of the points.
-- x <- "hint"
--->
-```
-
 ```{r}
 # Hypothetical test code block.
 # Write hints below the test code block using the syntax shown above.
 x <- "hint"
 ```
 
-```{=html}
+```` html
 <!-- HINT:
-[POINTS=33]
+[TITLE=Here is a Title, POINTS=33]
 Hints provide supportive nudges that guide learners toward the solution without giving away the answer.
 
 [TITLE=Here is a Title, POINTS=33]
@@ -42,9 +28,12 @@ Hints provide supportive nudges that guide learners toward the solution without 
 
 [TITLE=Solution, POINTS=100]
 - The final hint will be the solution. It should remove the remainder of the points.
-- x <- "hint"
--->
+- Wrap solution code with code fences:
 ```
+x <- "hint"
+```
+-->
+````
 
 ## Preserving line breaks in hints
 
