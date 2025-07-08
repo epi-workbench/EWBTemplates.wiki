@@ -8,7 +8,8 @@
 - [[Images and Media]]
 - [[Working with External Data]]
 - [[Code Blocks]]
-- [[Writing Test Feedback]]
+- [[Writing CSTs]]
+- [[Writing CST Feedback]]
 - [[Hints]]
 - [[Quizzes]]
 
