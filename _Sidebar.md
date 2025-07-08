@@ -3,7 +3,8 @@
 ## EWB Sytle Guides
 
 - [[Home]]
-- [[Markdown and Callout Boxes]]
+- [[Markdown]]
+- [[Callout Boxes]]
 - [[Images and Media]]
 - [[Working with External Data]]
 - [[Code Blocks]]
