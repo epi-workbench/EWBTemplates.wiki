@@ -249,13 +249,14 @@ Adjust the depth and directness of hints based on the type and difficulty of the
 
 # Hint Appendix
 
-### Hint for run-without-modification code blocks
+## Hint for run-without-modification code blocks
 
 ``` html
 <!-- HINT:
 [POINTS=0]
-- Please submit the code in this block without making any changes.
-- If the code has been modified, please click the reset button (🔄) on the code block toolbar along the left edge of the block to restore it to its original state.
+- This code block already contains the correct code. Please submit it without making any changes.
+- If you accidentally modified the code, click the reset button (🔄) on the toolbar to restore the original version.
+- Want to experiment or try something different? Open the interactive code console (</>) to explore safely without affecting your submission.
 -->
 ```
 [Top](#top)
