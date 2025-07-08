@@ -1,4 +1,6 @@
-This page is **not** intended to be a "how to" guide for creating R packages. For that, see [Hadley's R Packages book](https://r-pkgs.org/) or my [R Notes](https://brad-cannell.github.io/r_notes/my-package-notes.html).
+This page is **not** a step-by-step guide for creating R packages. For that, refer to: 
+ - [Hadley's R Packages book](https://r-pkgs.org/) 
+ - [Brad's R Notes on packages](https://brad-cannell.github.io/r_notes/my-package-notes.html).
 
 # Page Contents
 
@@ -6,52 +8,82 @@ This page is **not** intended to be a "how to" guide for creating R packages. Fo
 -   [Creating Quarto Template Files](#creating-quarto-template-files)    
 -   [RStudio Addins](#rstudio-addins)    
 -   [Issues](#issues)
+-   [Tips and Troubleshooting](#tips-and-troubleshooting)
 
 # Package Update Instructions
 
-After you make changes to the `EWBTemplates` package:
+When making changes to the `EWBTemplates` package, follow this general update workflow:
 
-* Save your changes
-* Update the package documentation using `devtools::document()`
-* Run build checks using `devtools::check()`
-* Update the package version number in the `DESCRIPTION` file
-* Update `news.md`
-* Build the package using `devtools::build()`
+1. Increment the version number in the `DESCRIPTION` file.
 
-[See R Notes on packages](https://brad-cannell.github.io/r_notes_quarto/chapters/packages_quick_start/packages_quick_start.html) for more information.
+2. Update the `NEWS.md` file to summarize changes.
+
+3. Save all changes.
+
+4. Regenerate documentation with `devtools::document()`.
+
+5. Run unit tests with `devtools::test()`.
+
+6. Run checks using `devtools::check()`.
+
+7. Build the package with `devtools::build()`.
+
+For more context and guidance, see: [Brad's R Notes – Package Quick Start](https://brad-cannell.github.io/r_notes_quarto/chapters/packages_quick_start/packages_quick_start.html)
 
 [Top](#top)
 
 # Creating Quarto Template Files
 
-This section contains notes on adding Quarto template files to the `EWBTemplates` package. 
+This section outlines how to add Quarto template files to the `EWBTemplates` package.
 
-* As of this writing, there isn't a way to add a qmd template to RStudio's `New Quarto Document` dialogue box the way you can with Rmd documents.
-* Following the advice on this [blog post](https://spencerschien.info/post/r_for_nonprofits/quarto_template/), we were able to create a qmd template file. 
-* The catch is that we also have to write a function to load the template file. For example, to load the coding lesson template file, we have to submit `EWBTemplates::new_quarto_lesson_coding()` to the console.
-* We were also able to create an addin for the function using [these instructions](https://rstudio.github.io/rstudioaddins/#:~:text=If%20you%20want%20to%20create,at%20inst%2Frstudio%2Faddins.).
+> [!WARNING]  
+> As of now, RStudio does not support adding `.qmd` templates to the New Quarto Document dialog the same way it supports `.Rmd` templates.
 
-## Quick instructions for creating new template files
+However, by following guidance from this [blog post](https://spencerschien.info/post/r_for_nonprofits/quarto_template/), it's possible to include Quarto templates in a package with a few workarounds:
 
-- Open `inst/extdata/_extensions/` and create a new folder for the template file.
-  - Give the folder the same name you will give the template file -- e.g., `lesson_coding`.
-- Inside the folder created above, add two files: 
-  1. `_extension.yml`: This file will contain metadata about the template file.
-  2. The template file -- e.g., `lesson_coding.qmd`.
-- Write a function for creating a copy of the template file and add it to the `R/` directory -- e.g., `new_quarto_lesson_coding.R`.
-- Write a unit test for the new function.
-- Optionally create an addin that runs the function above. See instructions below.
-- Complete all of the package update instructions listed at the top of the page.
+- A custom function is required to load the template. For example, to create a new coding lesson, run: `EWBTemplates::new_quarto_lesson_coding()`
+
+- Optionally, we can create a corresponding RStudio add-in using [these instructions](https://rstudio.github.io/rstudioaddins/#:~:text=If%20you%20want%20to%20create,at%20inst%2Frstudio%2Faddins.).
+
+## Quick steps to create a new Quarto template
+
+1. Navigate to `inst/extdata/_extensions/` and create a new folder for the template.
+
+    - Name the folder the same as the template file (e.g., `lesson_coding`).
+
+2. Inside this folder, add:
+
+    - `_extension.yml`: Contains metadata for the template.
+
+    - `<template>.qmd` (e.g., `lesson_coding.qmd`): The actual template file.
+
+3. In the `R/` directory, create a function that copies the template to the working directory (e.g., `new_quarto_lesson_coding.R`).
+
+4. Write a unit test for the function.
+
+5. Optionally, create an RStudio add-in that calls the function.
+
+6. Follow all steps in the [Package Update Instructions](#package-update-instructions) section above.
+
+[Top](#top)
 
 # RStudio Addins
 
-Additionally, this package contains **RStudio addins** to make loading template files even easier. The code for the addins are located in `inst/extdata`, `inst/rstudio`, and `R/`.
+This package includes **RStudio Addins** to make it even easier to insert template files. The supporting code is located in:
 
-## Quick instructions for creating new addins
+- `R/`: Contains the R functions triggered by the add-ins
 
-- Write the function you want to bind to an addin and add it to the `R/` directory -- e.g., `new_quarto_lesson_coding.R`.
-- Open `inst/extdata/rstudio/addins.dcf`. Add the metadata for the new addin.
-- Complete all of the package update instructions listed at the top of the page.
+- `inst/extdata/`: May contain data or assets used by the add-in functions
+
+- `inst/rstudio/`: Contains the `addins.dcf` file that defines add-in metadata
+
+## Quick Steps to Create a New Add-in
+
+1. Write the function you want to expose via the add-in, and place it in the `R/` directory (e.g., `new_quarto_lesson_coding.R`).
+
+2. Open `inst/rstudio/addins.dcf`, and add a new entry with metadata for your add-in.
+
+3. Complete the full [Package Update Instructions](#package-update-instructions) to regenerate documentation, check, and rebuild the package.
 
 [Top](#top)
 
@@ -74,3 +106,28 @@ Here is a template for issue labels, descriptions, and colors.
 | future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
 
 [Top](#top)
+
+# Tips and Troubleshooting
+
+## Avoiding Non-ASCII Character Errors (e.g., Emoji)
+
+When updating functions that insert text into `.qmd` files (e.g., `insert_hints()`), using emojis or other non-ASCII characters directly in string literals may cause `devtools::check()` to fail with an error like: `Found the following non-ASCII characters:`
+
+To fix this:
+
+- Replace the character with its Unicode-escaped version using `stringi::stri_escape_unicode()`.
+
+Example:
+
+```r
+stringi::stri_escape_unicode("🔄")
+#> "\\U0001f501"
+```
+
+- Then, update the string in your R function to use the escaped version:
+
+```r
+"Some text \\U0001f501 more text"
+```
+
+Alternatively, paste the line into ChatGPT and ask it to replace all non-ASCII characters with Unicode escapes.
