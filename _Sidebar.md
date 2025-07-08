@@ -2,20 +2,20 @@
 
 ## EWB Sytle Guides
 
-* [[Home]]
-* [[Markdown and Callout Boxes]]
-* [[Images and Media]]
-* [[Working with External Data]]
-* [[Code Blocks]]
-* [[Writing Test Feedback]]
-* [[Hints]]
-* [[Quizzes]]
+- [[Home]]
+- [[Markdown and Callout Boxes]]
+- [[Images and Media]]
+- [[Working with External Data]]
+- [[Code Blocks]]
+- [[Writing Test Feedback]]
+- [[Hints]]
+- [[Quizzes]]
 
 ## EWBTemplates Package
 
-* [[Package Updates]]   
-* [EWBTempates News](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)
+- [[Package Updates]]   
+- [EWBTempates News](https://github.com/epi-workbench/EWBTemplates/blob/master/NEWS.md)
 
 # EWBTemplates Wiki
 
-* [[Wiki Maintenance]]  
+- [[Wiki Maintenance]]  
