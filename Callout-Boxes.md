@@ -11,8 +11,8 @@ Stay consistent across lessons to ensure a polished, learner-friendly experience
 
 -   [Using Callout Boxes](#using-callout-boxes)
     -   [Titles: When, What, and How](#titles-when-what-and-how)
-  -   [Bullet Use in Callout Boxes](#bullet-use-in-callout-boxes)
-  -   [When to Make Callout Boxes Collapsible](#when-to-make-callout-boxes-collapsible)
+    -   [Bullet Use in Callout Boxes](#bullet-use-in-callout-boxes)
+    -   [When to Make Callout Boxes Collapsible](#when-to-make-callout-boxes-collapsible)
 -   [Callout Box Examples](#callout-box-examples)
 
 # Using Callout Boxes
