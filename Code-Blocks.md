@@ -7,8 +7,18 @@ This guide provides instructions on how to write **solution blocks**, **test blo
 
 # Page Contents
 
--   [TL;DR – Quick Code Block Reference](#tldr–quick-code-block-reference)
--   [Examples](#examples)
+- [TL;DR – Quick Code Block Reference](#tldr-quick-code-block-reference)
+- [Examples](#examples)
+  - [Initial code block](#initial-code-block)
+  - [Exercise code blocks](#exercise-code-blocks)
+  - [Solution code blocks](#solution-code-blocks)
+  - [Test code blocks](#test-code-blocks)
+  - [Hidden code blocks](#hidden-code-blocks)
+  - [Verbatim code blocks](#verbatim-code-blocks)
+  - [Noeval code blocks](#noeval-code-blocks)
+    - [✅ Use cases](#NA)
+  - [Results-only code blocks](#results-only-code-blocks)
+  - [Summary of Conventions](#summary-of-conventions)
 
 # TL;DR – Quick Code Block Reference
 
