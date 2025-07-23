@@ -6,6 +6,7 @@ This page distills best practices for crafting learner-friendly hints in Epi-Wor
 -   [Hint Titles](#hint-titles)
 -   [KP Deductions](#kp-deductions)
 -   [Writing Helpful Hints](#writing-helpful-hints)
+-   [CST Feedback vs. Hints](#cst-feedback-vs-hints)
 -   [Hint Appendix](#hint-appendix)
 
 Hints can be added below any code block using the following format:
@@ -246,6 +247,21 @@ Adjust the depth and directness of hints based on the type and difficulty of the
 | **Culminating exercises** | Minimal hints. Focus on breaking down the task, not how to code it |
 
 🪄 When in doubt, ask: What would keep the learner making progress without short-circuiting the learning opportunity?
+
+# CST Feedback vs. Hints
+
+<!-- Make sure that changes to this section are reflected on the Writing CST Feedback page -->
+
+|                        | **CST Feedback**                                   | **Hints**                                                     |
+|------------------------|----------------------------------------------------|----------------------------------------------------------------|
+| **When shown**         | Automatically on incorrect submission              | Manually when learner requests help                            |
+| **Tone**               | Subtle, light, non-directive                       | More detailed, layered, and explanatory                        |
+| **Form**               | Guiding questions or location-specific nudges      | Bulleted tips with optional section titles                     |
+| **Content**            | Where the issue is, not how to fix it              | Conceptual scaffolding, partial or complete solutions allowed  |
+
+Think of CST feedback as a polite tap on the shoulder and hints as a clue after raising your hand.
+
+[Top](#top)
 
 # Hint Appendix
 

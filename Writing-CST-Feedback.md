@@ -1,246 +1,80 @@
-> [!WARNING]  
-> 2025-06-12: This page needs to be updated to reflect the switch from `testwhat` to `testthat`. However, the process isn't solidified yet.
+This page is a reference for writing **Code Submission Test (CST) feedback messages** for Epi-Workbench coding exercises. It is not intended to comprehensively document the [`testthat`](https://testthat.r-lib.org/) package or all aspects of writing CSTs. Instead, this guide is intended for course authors who are already familiar with writing CSTs and want quick, practical guidance on how to write clear, helpful, and consistent feedback messages that appear when a test fails.
 
-> [!NOTE]  
-> As you work on this guide, it's fine to write something down that seems like it will be helpful or make sense and then change your mind later when you try using it in practice. That's totally fine. Just remember to come back and update this guide. Even better to provide an example of why the previous guidance didn't work out as expected.
-
-This page is a reference for writing `testthat` tests for Epi-Workbench coding exercises. It is not intended to comprehensively document the `testthat` package. For full documentation, see `testthat` [documentation](https://testthat.r-lib.org/).
+The focus here is on writing clear, helpful, and consistent **feedback messages**, particularly when a CST (Code Submission Test) fails. These messages appear automatically unless overwritten by a custom `info` message or a call to `testthat::fail()`.
 
 # Page Contents
 
--   [Test Feedback Message Style Guide](#test-feedback-message-style-guide)
--   [Examples of Feedback Messages](#examples-of-feedback-messages)
+- [When to Use Custom Feedback Messages](#when-to-use-custom-feedback-messages)
+- [Writing Good Feedback Messages](#writing-good-feedback-messages)
+    - [Examples](#examples)
+- [Adjusting Feedback By Exercise Type](#adjusting-feedback-by-exercise-type)
+- [CST Feedback vs. Hints](#cst-feedback-vs-hints)
+- [Examples of Feedback Messages](#examples-of-feedback-messages)
 
-# Test Feedback Message Style Guide
+# When to Use Custom Feedback Messages
 
-The focus here is on writing clear, helpful, and consistent **feedback messages**, particularly when an SCT fails. These messages appear automatically unless overwritten by a custom `missing_msg`, `incorrect_msg`, or `success_msg`.
+The default CST feedback messages are identical to those returned by `testthat`. However, default messages are often too technical or vague for beginners. Therefore, **course authors should write a custom failure message for every CST**. 
 
-## When to Use Custom Feedback Messages
+As of this writing, `testthat` does not offer a straightforward or consistent mechanism for defining custom **success** messages. Therefore, success messages are generally left to the default behavior.
 
-We do **not** need a custom message for every SCT.
+[Top](#top)
 
-Use the **default message** when:
-
--   The test failure clearly implies what went wrong
-    -   Example exercise: The learner is supposed to load the `dplyr` package with `library(dplyr)`.
-    -   Example default SCT message: "Have you correctly called the `library()` function to load the `dplyr` package?".
--   The SCT targets a single, specific issue that learners can fix without extra guidance.
-    -   Example exercise: The exercise block contains `___(alc_1)` and the learner is supposed to change it to `str(alc_1)`
-    -   Example default SCT message: "Have you called `str()`?".
-
-Write a custom message when:
-
-<!-- It isn't clear to me what all of these mean. I need to modify, delete, and/or add examples to clarify. -->
-
--   The default message would confuse learners (e.g., vague or overly technical).
-
--   The SCT checks structure or logic, not just presence or value (e.g., order of operations, function argument, use of `drop = FALSE`).
-
--   The code has multiple blanks or steps and the learner might not know which one is wrong.
-
--   You want to reinforce a concept (e.g., coercing variables to factors).
-
--   You want to give scaffolded, friendly encouragement or redirection.
-
-## Writing Good Feedback Messages
+# Writing Good Feedback Messages
 
 Good feedback messages:
 
--   Are short (ideally 1–2 lines).
+- Are **short** (ideally 1–2 lines)
+- Point out **where** the issue is, not necessarily **how** to fix it
+- **Guide** rather than give away the answer
+- Use **consistent tone and phrasing** across exercises so that learners know what to expect
+- Often take the form of a **question** instead of a statement
+- Avoid showing exact code unless it's a mechanical error (e.g., a typo)
 
--   Identify where the problem is, but not necessarily what the correct answer is.
+## Examples
 
--   Are guiding, not giving. Think nudge, don't solve.
+❌ “This is wrong.”  
+✅ “Did you create an object named `alc_1`? It looks like the code above creates an object named `alc_2`.”
 
--   Are consistent across exercises, so learners know what to expect.
+❌ “Set `skip = 1?`”  
+✅ “Did you remember to set `skip =` to the correct value?”
 
--   Often prefer questions over statements
+❌ “Use `read_csv()` instead.”  
+✅ “Did you use the correct function to read comma-separated values?”
 
--   Avoid revealing the solution unless it's a simple mechanical error (e.g., typo or missing object), avoid showing exact code in feedback.
+[Top](#top)
 
-**Examples:**
+# Adjusting Feedback By Exercise Type
 
-❌ “This is wrong.”
+Feedback tone and depth should match the **exercise type** and the learner’s stage in the course.
 
-✅ "We are creating an object named `alc_1`. The code above creates an object named `alc_2`."
+| Exercise Type             | Feedback Style                                                                                                                                                                             |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Basic coding exercise** | Friendly and guiding. More direct feedback is acceptable, especially when introducing new concepts — including showing the correct answer if appropriate.                                  |
+| **Lab exercise**          | Still guiding, but less prescriptive. Feedback should encourage synthesis and reinforce prior concepts without giving away full solutions.                                                 |
+| **Culminating exercise**  | Custom failure messages are still required for every CST, but they should **almost never give away the correct answer**. Feedback should only identify the mistake or issue, not provide the fix. |
 
-❌ “Set `skip = 1?`”
+Think of it as a spectrum: direct and supportive early on, gradually shifting to subtle and reflective as learners build confidence and independence.
 
-✅ “Did you remember to set `skip =` to the correct value?"
+[Top](#top)
 
-❌ “Use `read_csv()` instead.”
+# CST Feedback vs. Hints
 
-✅ “Did you use the correct function to read comma separated values?”
+<!-- Make sure that changes to this section are reflected on the Hints page -->
 
-## Adjusting Feedback by Exercise Type
+|                        | **CST Feedback**                                   | **Hints**                                                     |
+|------------------------|----------------------------------------------------|----------------------------------------------------------------|
+| **When shown**         | Automatically on incorrect submission              | Manually when learner requests help                            |
+| **Tone**               | Subtle, light, non-directive                       | More detailed, layered, and explanatory                        |
+| **Form**               | Guiding questions or location-specific nudges      | Bulleted tips with optional section titles                     |
+| **Content**            | Where the issue is, not how to fix it              | Conceptual scaffolding, partial or complete solutions allowed  |
 
-Feedback tone and depth should match the exercise type and learner expectations.
-
-| Exercise Type | Feedback Style |
-|----|----|
-| **Basic coding exercise** | Friendly, guiding, slightly more specific if needed |
-| **Lab exercise** | Still guiding, a little less specific to promote synthesis |
-| **Culminating exercise** | Minimal. Only nudge if learner is way off (e.g., wrong function) |
-
-<!-- We may want to add some examples here over time. -->
-
-## SCT Feedback vs. Hints
-
-|   | **SCT Feedback** | **Hints** |
-|----|----|----|
-| **Shown when** | Learner runs incorrect code | Learner explicitly asks for help |
-| **Tone** | Subtle, light, non-directive | More detailed, layered, and explanatory |
-| **Form** | Guiding questions, error location | Guiding questions, encourage critical thinking |
-| **Content** | Where the issue is, not how to fix it | Conceptual scaffolding, partial or whole solutions |
-
-> Think of SCT feedback as a polite tap on the shoulder and hints as a whispered clue after raising your hand.
+Think of CST feedback as a polite tap on the shoulder and hints as a clue after raising your hand.
 
 [Top](#top)
 
 # Examples of Feedback Messages
 
-## The `check_library()` function
-
-I this example the learner is asked to load the `dplyr` package.
-
-Solution block:
-
-```` r
-```{r, type=solution}
-library(dplyr)
-```
-````
-
-SCT with default feedback message:
-
-```` r
-```{r, type=test}
-ex() %>% check_library("dplyr")
-```
-````
-
-In this example, there's no need to write a custom SCT message. The default message, "Have you correctly called the `library()` function to load the `dplyr` package?" is sufficient.
-
-## The `check_object()` function
-
-In this example, the learner is asked to import an Excel file. We write an SCT to make sure they imported the data to an object named `alc_1` exactly.
-
-Solution block:
-
-```` r
-```{r, type=solution}
-alc_1 <- read_excel("Alcohol Study 1.xls")
-```
-````
-
-SCT with default feedback message:
-
-```` r
-```{r, type=test}
-ex() %>% check_object("alc_1") 
-```
-````
-
-The default feedback message returned by the SCT is: "Did you define the variable `alc_1` without errors?"
-
-This feedback might be useful, but in some cases it might be too vague. An alternative approach would be to add a feedback message like the following.
-
-SCT with custom feedback message:
-
-```` r
-```{r, type=test}
-# Confirm alc_1 exists and was named correctly
-ex() %>% 
-  check_object(
-    "alc_1",
-    undefined_msg = "Did you assign the imported data to an object named `alc_1` exactly?"
-  )  
-```
-````
-
-## The `check_function()` function
-
-In this example, the learner is asked to import an Excel file. We write an SCT to make sure they used the `read_excel()` function to do so.
-
-Solution block:
-
-```` r
-```{r, type=solution}
-alc_1 <- read_excel("Alcohol Study 1.xls")
-```
-````
-
-SCT with default feedback message:
-
-```` r
-```{r, type=test}
-ex() %>% check_function("read_excel")
-```
-````
-
-The default feedback message returned by the SCT is: "Have you called `read_excel()`?"
-
-This feedback might be useful, but in some cases it might also be too directed. An alternative approach would be to add a feedback message like the following.
-
-SCT with custom feedback message:
-
-```` r
-```{r, type=test}
-# Confirm that the learner used the `read_excel()` function
-ex() %>% 
-  check_function(
-    "read_excel",
-    not_called_msg = "Did you use the correct function to import an Excel file?"
-  )
-```
-````
-
-## The `check_arg()` function
-
-In this example, the learner is asked to import an Excel file. We write an SCT to make sure they passed the correct file path - `"Alcohol Study 1.xls"` - to the `read_excel()` function.
-
-Solution block:
-
-```` r
-```{r, type=solution}
-alc_1 <- read_excel("Alcohol Study 1.xls")
-```
-````
-
-SCT with default feedback message:
-
-```` r
-```{r, type=test}
-ex() %>% 
-  check_function(
-    "read_excel",
-    not_called_msg = "Did you use the correct function to import an Excel file?"
-  ) %>%
-  
-  # Confirm that the learner passed the correct file to the `read_excel()` function
-  check_arg("path") %>% check_equal()
-```
-````
-
-The default feedback message returned by the SCT is: "Check your call of `read_excel()`. Did you correctly specify the argument `path`? There might be a typo in there."
-
-This feedback might be useful, but in some cases it might also be too vague. For example, the learner not realize what "Did you correctly specify the argument `path`" means. An alternative approach would be to add a feedback message like the following.
-
-SCT with custom feedback message:
-
-```` r
-```{r, type=test}
-ex() %>% 
-  check_function(
-    "read_excel",
-    not_called_msg = "Did you use the correct function to import an Excel file?"
-  ) %>%
-  
-  # 2 - Confirm that the learner passed the correct file to the `read_excel()` function
-  check_arg("path") %>% check_equal("Did you use the correct file name?")
-```
-````
-
-In this case, passing the additional feedback message to the `check_equal()` function doesn't eliminate the default feedback message, it adds to it. So, the learner sees: "Check your call of `read_excel()`. Did you correctly specify the argument `path`? Did you use the correct file name?" However, this additional information appended to the end of the default feedback message might make a big difference for the learner.
+> [!NOTE]  
+> 2025-07-23: This section is still under development.
 
 [Top](#top)
