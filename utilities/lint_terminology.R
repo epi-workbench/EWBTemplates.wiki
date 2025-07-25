@@ -70,6 +70,11 @@
 #' replace outdated or inconsistent terminology, while allowing flexibility to mark 
 #' certain occurrences as intentionally retained.
 #'
+#' @references
+#' For design rationale, development history, and related discussions, see the 
+#' project conversation:  
+#' [ChatGPT Discussion on lint_terminology()](https://chat.openai.com/share/68838532-c388-8320-b180-b691133bb884)
+#'
 #' @examples
 #' # Lint for the term "instructor" and interactively replace with "author"
 #' lint_terminology(here::here(),

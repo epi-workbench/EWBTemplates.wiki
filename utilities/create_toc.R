@@ -24,18 +24,20 @@
 #'
 #' @references
 #' ChatGPT conversation on generating Markdown TOCs in R:  
-#' \url{https://chat.openai.com/share/4aeac8d7-3cbb-4f24-8de4-808f79b87a2a}
+#' \url{https://chat.openai.com/share/4aeac8d7-3cbb-4f24-8de4-808f79b87a2a}  
+#' ChatGPT conversation on refining slugify, code block handling, and tests:  
+#' \url{https://chat.openai.com/share/f700f84a-3e1b-4ad8-99dd-7eb644218eb7}
 #'
 #' @examples
 #' \dontrun{
 #' # Example usage with a local file:
 #' toc <- create_toc("my-document.md")
 #' cat(toc)
-#' 
+#'
 #' # Alternative style
 #' create_toc("my-document.md") |> cat()
 #' }
-#' 
+#'
 #' @export
 create_toc <- function(path) {
   
