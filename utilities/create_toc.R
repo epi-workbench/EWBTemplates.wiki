@@ -11,16 +11,6 @@
 #' @return A single character string containing the Markdown-formatted table of
 #' contents. If no headings are found, a fallback message is returned.
 #'
-#' @examples
-#' \dontrun{
-#' # Example usage with a local file:
-#' toc <- create_toc("my-document.md")
-#' cat(toc)
-#' 
-#' # Alternative style
-#' create_toc("my-document.md") |> cat()
-#' }
-#'
 #' @details
 #' Headings are detected using the standard ATX-style Markdown syntax (e.g.,
 #' `#`, `##`, ..., `######`). Setext-style headings (`===` and `---`) are not
@@ -36,18 +26,29 @@
 #' ChatGPT conversation on generating Markdown TOCs in R:  
 #' \url{https://chat.openai.com/share/4aeac8d7-3cbb-4f24-8de4-808f79b87a2a}
 #'
+#' @examples
+#' \dontrun{
+#' # Example usage with a local file:
+#' toc <- create_toc("my-document.md")
+#' cat(toc)
+#' 
+#' # Alternative style
+#' create_toc("my-document.md") |> cat()
+#' }
+#' 
 #' @export
 create_toc <- function(path) {
   
   # Helper function to convert heading text into a GitHub-style anchor link
   # Steps: lowercase, remove punctuation, replace spaces with hyphens
   slugify <- function(text) {
-    text <- tolower(text)                               # Lowercase
-    text <- iconv(text, to = "ASCII//TRANSLIT")         # Normalize Unicode (e.g., é → e)
-    text <- gsub("[^a-z0-9 -]", "", text)               # Keep letters, digits, spaces, and dashes only
-    text <- gsub("\\s+", "-", text)                     # Replace spaces with hyphens
-    text <- gsub("-+", "-", text)                       # Collapse multiple hyphens
-    text <- gsub("^-|-$", "", text)                     # Trim leading/trailing hyphens
+    text <- tolower(text)                                # Lowercase
+    text <- gsub("[[:punct:]]", "", text)                # Remove punctuation (incl. symbols like ✅)
+    text <- iconv(text, from = "UTF-8", to = "ASCII//TRANSLIT", sub = "") # Remove non-ASCII cleanly
+    text <- gsub("[^a-z0-9 -]", "", text)                # Keep only letters, digits, spaces, and hyphens
+    text <- gsub("\\s+", "-", text)                      # Replace spaces with hyphens
+    text <- gsub("-+", "-", text)                        # Collapse multiple hyphens
+    text <- gsub("^-|-$", "", text)                      # Trim leading/trailing hyphens
     text
   }
   
@@ -108,5 +109,5 @@ create_toc <- function(path) {
   paste(toc, collapse = "\n")
 }
 
-# To run
-create_toc("Code-Blocks.md") |> cat()
+# Examples for testing ----
+# create_toc(here::here("Code-Blocks.md")) |> cat()
