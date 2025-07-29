@@ -19,6 +19,9 @@
 # Path to the real check_wiki.R file (used in tests that call the actual function)
 check_wiki_path <- here::here("utilities", "check_wiki.R")
 
+# Load the check_wiki() function into the test environment
+source(check_wiki_path)
+
 
 # -----------------------------------------------------------------------------
 # Test 1: check_wiki() sources lint_terminology() from the given path

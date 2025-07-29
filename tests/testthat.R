@@ -31,3 +31,4 @@ library(testthat)
 message("✅ Running all tests in tests/testthat/ ...")
 test_dir("tests/testthat", reporter = "summary")
 message("🎯 Test run complete.")
+
