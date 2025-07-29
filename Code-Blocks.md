@@ -466,7 +466,7 @@ When authoring exercises, follow this workflow:
 # Non-Evaluated code blocks
 
 - Non-Evaluated Code Blocks (i.e., **noeval blocks**) are a flexible tool for teaching code that may not run successfully.  
-- These blocks are **visible** to learners and can be **executed** like any other code block, but they are **not checked for correctness** and do not award [knowledge points (KP)](#kp-deductions).  
+- These blocks are **visible** to learners and can be **executed** like any other code block, but they are **not checked for correctness** and do not award [knowledge points (KP)](https://github.com/epi-workbench/EWBTemplates/wiki/Hints#kp-deductions).  
 - Learners must still **run noeval blocks** before moving on to the next lesson.  
 - They are useful for:
   - Showing code that is expected to **produce an error** (e.g., to teach debugging or error handling).  
