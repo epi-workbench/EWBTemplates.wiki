@@ -7,6 +7,10 @@
 #' removed from the link but retained in the display text.
 #'
 #' @param path A string specifying the path to the Markdown file to be scanned.
+#' @param max_depth An integer between 1 and 6 specifying the maximum heading 
+#'   level to include in the TOC. For example, `max_depth = 2` (default) will 
+#'   include only `#` and `##` headings, while deeper headings (e.g., `###`) 
+#'   will be excluded.
 #'
 #' @return A single character string containing the Markdown-formatted table of
 #' contents. If no headings are found, a fallback message is returned.
@@ -16,6 +20,10 @@
 #' `#`, `##`, ..., `######`). Setext-style headings (`===` and `---`) are not
 #' currently supported. Code blocks delimited by three or more backticks are
 #' correctly identified and skipped during heading detection.
+#' 
+#' The `max_depth` argument allows control over how many heading levels are 
+#' included. This is useful when you want a concise TOC that omits deeply nested 
+#' sections.
 #'
 #' Anchor links are created by converting the heading text to lowercase,
 #' removing all non-alphanumeric characters (except spaces and hyphens), and
@@ -30,16 +38,23 @@
 #'
 #' @examples
 #' \dontrun{
-#' # Example usage with a local file:
-#' toc <- create_toc("my-document.md")
-#' cat(toc)
+#' # Include only H1 and H2 headings (default)
+#' cat(create_toc("my-document.md"))
 #'
-#' # Alternative style
-#' create_toc("my-document.md") |> cat()
+#' # Include up to H3 headings
+#' cat(create_toc("my-document.md", max_depth = 3))
+#'
+#' # Include all headings (H1–H6)
+#' cat(create_toc("my-document.md", max_depth = 6))
 #' }
 #'
 #' @export
-create_toc <- function(path) {
+create_toc <- function(path, max_depth = 2) {
+  
+  # Validate max_depth input
+  if (!is.numeric(max_depth) || max_depth < 1 || max_depth > 6) {
+    stop("`max_depth` must be a number between 1 and 6.")
+  }
   
   # Helper function to convert heading text into a GitHub-style anchor link
   # Steps: lowercase, remove punctuation, replace spaces with hyphens
@@ -90,6 +105,9 @@ create_toc <- function(path) {
       if (length(match) > 0) {
         level <- nchar(match[2])         # Heading level (number of # symbols)
         title <- match[3]                # Text after the # symbols
+        
+        # Skip headings deeper than max_depth
+        if (level > max_depth) next
         
         # Skip the TOC title itself
         if (tolower(title) == "page contents") next

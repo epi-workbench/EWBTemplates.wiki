@@ -138,3 +138,36 @@ test_that("create_toc returns fallback message for files with no headings", {
   # Verify fallback text appears in the result
   expect_match(toc, "\\*No headings found\\.\\*")
 })
+
+# -----------------------------------------------------------------------------
+# Test 6: Controlling heading depth with max_depth
+# -----------------------------------------------------------------------------
+# This test ensures that:
+# - The max_depth parameter correctly filters out headings deeper than the limit
+# - The default (2) excludes level-3 headings and beyond
+# - Increasing max_depth allows deeper headings to appear
+test_that("max_depth correctly filters headings by level", {
+  md <- c(
+    "# H1",
+    "## H2",
+    "### H3",
+    "#### H4"
+  )
+  file <- write_md(md)
+  
+  # Default: should only include H1 and H2
+  toc_default <- create_toc(file)
+  expect_true(grepl("\\[H1\\]", toc_default))
+  expect_true(grepl("\\[H2\\]", toc_default))
+  expect_false(grepl("\\[H3\\]", toc_default))
+  expect_false(grepl("\\[H4\\]", toc_default))
+  
+  # Allow up to level 3
+  toc_h3 <- create_toc(file, max_depth = 3)
+  expect_true(grepl("\\[H3\\]", toc_h3))
+  expect_false(grepl("\\[H4\\]", toc_h3))
+  
+  # Allow all levels
+  toc_all <- create_toc(file, max_depth = 6)
+  expect_true(grepl("\\[H4\\]", toc_all))
+})
