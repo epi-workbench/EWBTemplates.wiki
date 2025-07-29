@@ -550,11 +550,11 @@ print(df)
 # Hidden Block for Local Testing Only
 # -----------------------------------------------------------------------------
 
-# Setup the simulated student environment
-student_env <- new.env()
-rm(list = ls(envir = student_env), envir = student_env)
+# Setup the simulated learner environment
+learner_env <- new.env()
+rm(list = ls(envir = learner_env), envir = learner_env)
 
-# Simulated student submissions
+# Simulated learner submissions
 correct        <- 'print(df)'
 wrong_print    <- 'Print(df)'
 wrong_function <- 'View(df)'
@@ -562,19 +562,19 @@ wrong_data     <- 'print(mtcars)'
 wrong_no_print <- 'df'
 
 # Set the active submission
-student_code <- correct
+learner_code <- correct
 
 # Gracefully evaluate code (prevents early error from stopping tests)
-try(eval(parse(text = student_code), envir = student_env), silent = TRUE)
+try(eval(parse(text = learner_code), envir = learner_env), silent = TRUE)
 
 # Code Submission Tests (CSTs)
 # -----------------------------------------------------------------------------
 
 # 1 - Check to make sure the code is submitted without modification
-# Since the student is only expected to click submit and not modify the
+# Since the learner is only expected to click submit and not modify the
 # scaffolded code, a single exact match test is sufficient.
 test_that("Submit `print(df)` exactly", {
-  if (trimws(student_code) != "print(df)") {
+  if (trimws(learner_code) != "print(df)") {
     fail("This code block already contains the correct code. Please submit it without making any changes. 
 If you accidentally modified the code, click the reset button (🔁) on the toolbar to restore the original version. 
 Want to experiment or try something different? Open the interactive code console (</>) to explore safely without affecting your submission.")
@@ -586,10 +586,10 @@ Want to experiment or try something different? Open the interactive code console
 
 ```{r, type=test}
 # 1 - Check to make sure the code is submitted without modification
-# Since the student is only expected to click submit and not modify the
+# Since the learner is only expected to click submit and not modify the
 # scaffolded code, a single exact match test is sufficient.
 test_that("Submit `print(df)` exactly", {
-  if (trimws(student_code) != "print(df)") {
+  if (trimws(learner_code) != "print(df)") {
     fail("This code block already contains the correct code. Please submit it without making any changes. 
 If you accidentally modified the code, click the reset button (🔁) on the toolbar to restore the original version. 
 Want to experiment or try something different? Open the interactive code console (</>) to explore safely without affecting your submission.")
