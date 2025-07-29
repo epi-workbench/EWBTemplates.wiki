@@ -140,8 +140,6 @@ Code scaffolding is the fully or partially completed solution to the coding exer
 
 Exercise code blocks can be presented to learners in three ways:
 
----
-
 #### 1. Complete code scaffolding (no modification code blocks)**
 
 An exercise code block may include the **fully complete** solution when the learner opens the lesson. For example:
@@ -161,9 +159,7 @@ Use complete scaffolding when:
 1. **Introducing a new concept** for the first time, where the focus is on showing the correct code and result rather than having learners write it. Include explanatory text about what the code does and why the result matters.  
 2. The code uses an **already-covered concept** as an intermediate step that is necessary to progress but not central to the lesson's learning objective. In these cases, the learner still needs to **run the code**, and the system still needs to **verify that it was executed correctly** to avoid issues in later blocks. However, there is no need for the learner to spend significant time thinking about or discussing this code at this point in the lesson.
 
-> With this additional context, instructions can often be shorter and more focused.
-
----
+With this additional context, instructions can often be shorter and more focused.
 
 #### 2. **Partial code scaffolding**
 
@@ -261,8 +257,6 @@ Terms like "long," "complicated," and "many concepts" are inherently subjective,
 - If you need **more than three blanks** in your partially scaffolded code, consider breaking it into multiple blocks.
 - If you require **more than five CSTs** to check correctness, or if your CSTs become difficult to write or debug, the exercise may be testing too much at once. Breaking it into smaller steps simplifies both authoring and learning.
 
----
-
 #### Example: Too long
 
 ````r
@@ -282,8 +276,6 @@ ____(census) +
 ````
 
 This single block tests **three separate skills** — loading a package, counting frequencies, and creating a plot — each of which could be its own learning step. Multiple blanks increase complexity, and writing CSTs for all possible solutions becomes cumbersome.
-
----
 
 #### Example: Better — split into three blocks
 
@@ -337,8 +329,6 @@ x <- 15
 - A common use case is to **experiment with Code Submission Tests (CSTs)**.  
 - Use the `type=hide` option in the code block header to designate a hidden code block.  
 - You can also insert a hidden code block into the active Quarto lesson file using the **Insert Hidden Code Block** RStudio Addin (available in the [EWBTemplates](https://github.com/epi-workbench/EWBTemplates) package).
-
----
 
 ## Example hidden code block syntax
 
@@ -521,8 +511,6 @@ When designing coding exercises, choose the block type based on what you need to
 > - For No Modification blocks, use the **No Modification Hidden Block Template** to write CSTs that check for unchanged code.  
 > - Insert via: `Addins` → `Insert Hidden Code Block` → `No Modification`.
 
----
-
 ### Example: Noeval vs. no modification blocks
 
 Let's use a very simple coding exercise as an illustrative example. Here, we just want learners to print the `df` data frame using `print(df)`. 
@@ -663,8 +651,6 @@ While verbatim and noeval blocks both make code **visible** to learners, they se
   - Are editable and can be executed.  
   - Must be run before learners can progress.  
   - Allow learners to experiment but do not check correctness.
-
----
 
 ### When to Use Verbatim Code Blocks
 
