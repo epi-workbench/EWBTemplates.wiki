@@ -2,16 +2,25 @@ This page contains guidance for updating and maintaining the `EWBTemplates` wiki
 
 # Page Contents
 
--   [Quick Start](#quick-start)
--   [Cloning the Wiki Locally](#cloning-the-wiki-locally)
--   [Wiki Headings](#wiki-headings)
--   [Creating New Wiki Pages](#creating-new-Wiki-pages)
--   [Page Contents](#page-contents)
--   [Sidebars](#sidebars)
--   [Footers](#footers)
--   [Links](#links)
--   [Images](#images)
--   [Callout Boxes](#callout-boxes)
+- [Quick Start](#quick-start)
+- [Cloning the Wiki Locally](#cloning-the-wiki-locally)
+- [Wiki Headings](#wiki-headings)
+- [Creating New Wiki Pages](#creating-new-wiki-pages)
+  - [Heading Style Guidelines](#heading-style-guidelines)
+  - [Maintaining the page contents section](#maintaining-the-page-contents-section)
+- [Sidebars](#sidebars)
+- [Footers](#footers)
+- [Links](#links)
+  - [External links](#external-links)
+  - [Section links](#section-links)
+  - [Wiki page links](#wiki-page-links)
+- [Images](#images)
+  - [Standard markdown syntax](#standard-markdown-syntax)
+  - [HTML img tag](#html-img-tag)
+  - [GitHub markup syntax](#github-markup-syntax)
+- [Callout boxes](#callout-boxes)
+- [Running Wiki Quality Checks](#running-wiki-quality-checks)
+  - [Updating the Checks](#updating-the-checks)
 
 # Quick Start
 
@@ -97,22 +106,80 @@ On GitHub,
 
 # Page Contents
 
-The `Page contents` section serves as a miniature `Table of contents` for the current page. The sidebar is serves as the main table of contents for the wiki overall. 
+The `Page contents` section serves as a miniature `Table of contents` for the current page. It helps readers quickly navigate long documents, while the wiki sidebar serves as the main navigation for the entire wiki. 
 
-Here is what the markdown for the `Page contents` section of this page looked like at the time of this writing:
+The contents of this section should always accurately reflect the headings in the page. To keep it up to date, we use the `create_toc()` utility function.
 
-``` markdown
-# Page contents
+## Heading Style Guidelines
 
--   [Quick start](#quick-start)
--   [Cloning the wiki locally](#cloning-the-wiki-locally)
--   [Wiki headings](#wiki-headings)
--   [Creating new wiki pages](#creating-new-Wiki-pages)
--   [Page contents](#page-contents)
--   [Sidebars](#sidebars)
--   [Footers](#footers)
--   [Links](#links)
+To maintain consistency across the wiki:
+
+- **Level 1 headings** (`#`) should be written in **Title Case**.
+- **All other headings** (`##` and deeper) should be written in regular sentence case.
+
+These conventions improve readability and align with the formatting used in the automatically generated Page Contents links.
+
+## Maintaining the page contents section
+
+You do not need to manually write or edit this section. Instead, run the `create_toc()` function to generate it automatically:
+
+1. Open an R session in the project root.
+
+2. Source the TOC generator:
+
+```r
+source("utilities/create_toc.R")
 ```
+
+3. Generate a TOC for the page you are editing:
+
+```r
+cat(create_toc("path/to/wiki-page.md"))
+```
+
+4. Copy the output and paste it under the # Page Contents heading in the wiki file.
+  - The function automatically excludes the Page Contents heading itself.
+  - By default, only level 1 and level 2 headings are included.
+  
+### Including deeper headings
+
+If you need to display more levels in the TOC, adjust the max_depth argument:
+
+```r
+Copy
+Edit
+# Include up to level 3 headings
+cat(create_toc("path/to/wiki-page.md", max_depth = 3))
+
+# Include all headings (levels 1–6)
+cat(create_toc("path/to/wiki-page.md", max_depth = 6))
+```
+
+### Example page contents markdown
+
+Here is what the Page Contents section of this page looked like at the time of this writing:
+
+```
+# Page Contents
+
+- [Quick Start](#quick-start)
+- [Cloning the Wiki Locally](#cloning-the-wiki-locally)
+- [Wiki Headings](#wiki-headings)
+- [Creating New Wiki Pages](#creating-new-wiki-pages)
+- [Sidebars](#sidebars)
+- [Footers](#footers)
+- [Links](#links)
+  - [External links](#external-links)
+  - [Section links](#section-links)
+  - [Wiki page links](#wiki-page-links)
+- [Images](#images)
+  - [Standard markdown syntax](#standard-markdown-syntax)
+  - [HTML img tag](#html-img-tag)
+  - [GitHub markup syntax](#github-markup-syntax)
+- [Callout boxes](#callout-boxes)
+```
+
+Always regenerate this section with `create_toc()` whenever you add, remove, or rename headings. This ensures the page contents remain accurate and consistent with the document.
 
 [Top](#top)
 
@@ -272,5 +339,37 @@ Here is an example of all 5 types of callout boxes that work with GitHub wiki pa
 
 > [!CAUTION]
 > Negative potential consequences of an action.
+
+[Top](#top)
+
+# Running Wiki Quality Checks
+
+The wiki quality checks are designed to enforce consistent terminology and help catch common errors before committing changes. These checks use the `check_wiki()` function, which scans the wiki for predefined terms (e.g., replacing "instructor" with "author" and "student" with "learner") and optionally runs additional validations.
+
+**When to run:**
+
+- After making any edits to wiki pages, especially if they involve terminology updates.
+- Before committing changes to GitHub to ensure consistency and avoid repeated review comments.
+- Whenever new ignore rules or terminology replacements are added.
+
+**How to run:**
+- Open the `utilities/check_wiki.R` file in RStudio.
+- Click the `Source` button (or press `Ctrl + Shift + S`).
+- Review the output in the console. If interactive prompts appear, follow them to approve or ignore flagged terms.
+- Follow the printed reminders to source `testthat.R` (if utility functions were changed) and commit your updates to GitHub.
+
+## Updating the Checks
+
+The behavior of `check_wiki()` is driven by two files:
+
+1. `utilities/wiki_lint_jobs.R` – Defines the terminology checks to run.
+  - To add a new rule, copy an existing block in wiki_lint_jobs.R, update the target, replacement, and ignore_path, and save the file.
+  - Create a new ignore file if needed (e.g., .dataset_ignore.txt) to store patterns that should not trigger warnings.
+
+2. `utilities/lint_terminology.R` – Implements the scanning and replacement logic.
+  - Only modify this if you need to change how linting works (e.g., how matches are detected).
+  - If changes are made here, run `testthat.R` to confirm that the functionality still works correctly.
+
+The tests for these checks are located in `tests/testthat/test-check_wiki.R` and should pass before committing any updates. If you add new terminology rules, update the tests where necessary to reflect the changes.
 
 [Top](#top)

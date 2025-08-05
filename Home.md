@@ -37,15 +37,7 @@ Coding exercises are the primary mode of content delivery on Epi-Workbench. Thes
 
 ### Check-on-Learning (COL) Quizzes
 
-COL quizzes are short, low-stakes assessments embedded throughout each course. They help learners quickly check their understanding of key concepts introduced in written lessons, videos, or coding exercises. Learners can take each quiz as many times as they like, promoting practice and confidence without penalty.
-
-> [!note]
-> **Quick Checks**   
-> - 2025-06-30: We are in the processes of developing the ability to embed quiz questions in markdown lessons. We are referring to them as "Quick Checks." When their design and function are finalized, we will document them on the [[Quizzes]] page. And although they are not a lesson type, per se, we may also add them to this list.
-> - 2025-07-04: Just refer to embedded quiz questions as check on learning questions as well. In fact, we should try to use only embedded questions.
-
-> [!note]
-> Every EWB lesson should have a minimum of two and maximum of 5 COL questions.
+COL quizzes are short, low-stakes assessments embedded throughout each course. They help learners quickly check their understanding of key concepts introduced in written lessons, videos, or coding exercises. Learners can take each quiz as many times as they like, promoting practice and confidence without penalty. Additional details are available on the [[Quizzes]] page.
 
 ### Lab Exercises
 
