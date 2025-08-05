@@ -244,7 +244,7 @@ COL questions are usually **embedded directly** into lesson markdown to create a
 ```{quiz,id=28}
 <!-- Question: What is the name of the function we used in the co... -->
 <!-- Type: Single Choice -->
-
+```
 ````
 
 - Use **H2 headings** when the question is associated with a subsection of a lesson.  
