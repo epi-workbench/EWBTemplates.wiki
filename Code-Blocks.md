@@ -11,10 +11,10 @@ This page explains how to use the different types of code blocks available for c
 - [Solution Code Blocks](#solution-code-blocks)
   - [Example solution code block syntax](#example-solution-code-block-syntax)
   - [Example hidden code block syntax](#example-hidden-code-block-syntax)
-  - [Why Use Hidden Code Blocks?](#why-use-hidden-code-blocks)
+  - [Why use hidden code blocks?](#why-use-hidden-code-blocks)
 - [Test code blocks](#test-code-blocks)
   - [Example test code block syntax](#example-test-code-block-syntax)
-  - [Recommended Workflow](#recommended-workflow)
+  - [Recommended workflow](#recommended-workflow)
 - [Non-Evaluated code blocks](#nonevaluated-code-blocks)
   - [Example no evaluation code block syntax](#example-no-evaluation-code-block-syntax)
   - [Choosing between noeval blocks and no modification blocks](#choosing-between-noeval-blocks-and-no-modification-blocks)
@@ -140,7 +140,7 @@ Code scaffolding is the fully or partially completed solution to the coding exer
 
 Exercise code blocks can be presented to learners in three ways:
 
-#### 1. Complete code scaffolding (no modification code blocks)**
+#### 1. Complete code scaffolding (no modification code blocks)
 
 An exercise code block may include the **fully complete** solution when the learner opens the lesson. For example:
 
@@ -402,7 +402,7 @@ Want to experiment or try something different? Open the interactive code console
   Write your CSTs here.  
   > 💡 *Tip:* Use LLMs to draft tests or debug error messages when needed.
   
-## Why Use Hidden Code Blocks?
+## Why use hidden code blocks?
 
 While hidden code blocks are not strictly required — the EWB platform ignores them and learners never see them — they are **strongly recommended** because they provide the best way to **develop and test CSTs locally**.
 
@@ -444,7 +444,7 @@ Want to experiment or try something different? Open the interactive code console
 ```
 ````
 
-## Recommended Workflow
+## Recommended workflow
 
 When authoring exercises, follow this workflow:
 
