@@ -658,6 +658,9 @@ While verbatim and noeval blocks both make code **visible** to learners, they se
 - **Use case:** To **remind learners** of code they have already seen (e.g., earlier in the same lesson or a previous one) where there is **no value** in having them run it again.  
   - Example: *"Earlier, we saw this code prints our data frame:"* followed by a verbatim block.  
   - In this case, the block serves as a quick reference rather than an interactive task.
+- **Use case:** To show learners code that we don't want them to run or can't be run on the EWB platform.
+  - Example: *"Here is how we install packages in R:"* followed by a verbatim block.
+  - In this case, the block contains code that can't be run on the EWB platform.
 
 [Top](#top)
 
