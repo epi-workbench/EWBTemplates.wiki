@@ -635,11 +635,9 @@ mean(c(1, 2, 3))
 ````
 
 > [!NOTE]
-> If you accidentally use **only three backticks** (e.g., ` ```r `), the platform may render the block incorrectly — often with a **light blue background highlighting just the text**, rather than displaying it in a proper code block with a full-width gray background.
+> If you accidentally use **only three backticks** (e.g., ` ```r `), the platform may render the verbatim code blocks incorrectly — often with a light blue background highlighting just the text, rather than displaying it in a proper code block with a full-width gray background.
 > 
-> To avoid this, always use **four backticks** for verbatim code blocks. For example:
-> 
-> <code>````r</code>
+> To avoid this, always use **four backticks** for verbatim code blocks. For example: <code>````r</code>
 
 ## Choosing between verbatim code blocks and non-evaluated (noeval) code blocks
 
