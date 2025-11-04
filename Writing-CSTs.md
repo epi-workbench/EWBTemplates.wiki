@@ -12,7 +12,28 @@ This page is a reference for writing Code Submission Tests (CSTs) for Epi-Workbe
     - [Header 2](#)
     - [Header 2](#)
 
+# Using EWBTemplates Addins
+
+There are multiple ways to create coding exercises.
+
+The EWBTemplates package offers to helper functions to make the process easier. However, there are multiple options even when using the EWBTemplates package.
+
+## No modification code blocks
+
+Here is the easiest way to get started in the most basic scenario (a no modification code block):
+
+- Install and load EWBTemplates.
+- Click `Addins` -> `Insert Coding Exercise` -> `No Modification (CSTs for unmodified code blocks)`
+
+This will add:
+- Coding exercise block: Empty
+- Solution code block: Empty
+- Hidden code block: Containing the basic code testing scaffolding
+- Test code block: Containing a CST to check that the code in the coding exercise block wasn't modified
+- Hint block: Appropriate for a no modification coding exercise
+
 # Writing CST Descriptions
+
 If a CST fails, a toast box will appear in the top-right corner of the screen. The first thing the learner will see in the toast is `TEST FAILED:` followed by a description of the test that failed. The description is taken from the `desc` argument to the `test_that()` function used to write the CST. 
 
 For example, if we wrote the following CST:
