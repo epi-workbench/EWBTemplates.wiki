@@ -45,7 +45,8 @@ Good feedback messages:
 
 # Adjusting Feedback By Exercise Type
 
-> [!IMPORTANT] - EWB Culminating Exercises
+> [!IMPORTANT]
+> EWB Culminating Exercises
 > - Should we give any CST feedback? Or should we just give some very generic “nice try” kind of message? Learners can still use hints.
 > - And should we add a message to the top of the culminating exercise letting learners know how it’s harder than the lab?
 
