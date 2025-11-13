@@ -63,5 +63,5 @@ From [chapter 13 of R Packages (2e)](https://r-pkgs.org/testing-basics.html#test
 
 Summary:
 - The `test_that()` description should be a concise statement of the CST's purpose.
-- It should not give aways the answer.
+- It should not give always the answer.
 - It should be followed by a failure message that provides learners with more information about why the CST failed and how to fix it. See [[Writing-CST-Feedback]]
