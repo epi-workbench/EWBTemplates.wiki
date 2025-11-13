@@ -5,7 +5,7 @@ The **EWBTemplates Wiki** is the definitive reference for creating and maintaini
 > - Take a look at this [GitHub Docs](https://docs.github.com/en/search-github/searching-on-github/searching-wikis) page for guidance on searching the wiki.
 > - Example: To search the wiki for information about creating a tip callout box:
 >   - Click in the search bar in the top-right corner of the page.
->   - With `repo:epi-workbench/EWBTemplates` alredy included, type `tip callout` and click enter/return.
+>   - With `repo:epi-workbench/EWBTemplates` already included, type `tip callout` and click enter/return.
 >   - Click `Wikis` in the `Filter by` toolbar on the left side of the screen.
 >   - Click a result. Doing so will take you to the page with the result. It will not take you to the location of the result. Search for the term on the page using the browswers search feature (e.g., `command` + `F`) after navigating to the page with the result.
 
