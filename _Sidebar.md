@@ -1,8 +1,12 @@
 <img src="img/epi_workbench_epi_favicon.png" alt="Epi-Workbench hex logo" width="100" height="115" style="margin: 0 1em 0 1em">
 
-# EWB Sytle Guides
+# EWB Sytle Guides & SOPs
 
 - [[Home]]
+
+## Course Creation
+
+- [[Creating New Courses]]
 
 ## Lesson Creation
 

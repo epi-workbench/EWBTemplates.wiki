@@ -1,0 +1,2 @@
+- I need to create one or more wiki pages about creating new courses.
+- Currently, the notes are stored in this ClickUp Doc: https://app.clickup.com/8446862/v/dc/81rwe-5751/81rwe-11671
