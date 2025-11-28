@@ -56,11 +56,7 @@ Feedback tone and depth should match the **exercise type** and the learner’s s
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Basic coding exercise** | Friendly and guiding. More direct feedback is acceptable, especially when introducing new concepts — including showing the correct answer if appropriate.                                  |
 | **Lab exercise**          | Still guiding, but less prescriptive. Feedback should encourage synthesis and reinforce prior concepts without giving away full solutions.                                                 |
-| **Culminating exercise**  | In culminating exercises, CST feedback should be intentionally minimal to create an appropriate step up in difficulty from the lab. Instead of providing targeted, guiding messages, culminating exercise CSTs use a single generic feedback line:
-
-> “It looks like your code isn’t quite right. Try again or open a hint if you get stuck.”
-
-This approach shifts more responsibility to the learner, reinforces independent debugging skills, and mirrors real-world analytic workflows where detailed, line-by-line feedback is rarely available. Learners can still access more explicit guidance through the hint system — at a knowledge points (KP) cost — preserving support without reducing the challenge of the culminating assessment. |
+| **Culminating exercise**  | In culminating exercises, CST feedback should be intentionally minimal to create an appropriate step up in difficulty from the lab. Instead of providing targeted, guiding messages, culminating exercise CSTs use a single generic feedback line: `It looks like your code isn’t quite right. Try again or open a hint if you get stuck.` This approach shifts more responsibility to the learner, reinforces independent debugging skills, and mirrors real-world analytic workflows where detailed, line-by-line feedback is rarely available. Learners can still access more explicit guidance through the hint system — at a knowledge points (KP) cost — preserving support without reducing the challenge of the culminating assessment. |
 
 Think of it as a spectrum: direct and supportive early on, gradually shifting to subtle and reflective as learners build confidence and independence.
 
