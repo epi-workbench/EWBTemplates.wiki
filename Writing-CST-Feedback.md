@@ -21,6 +21,11 @@ As of this writing, `testthat` does not offer a straightforward or consistent me
 
 # Writing Good Feedback Messages
 
+> [!IMPORTANT]
+> EWB Culminating Exercises
+> - The feedback guidance in this section is for coding exercises and labs only.
+> - In culminating exercises, CST feedback should be intentionally minimal to create an appropriate step up in difficulty from the lab. See [Adjusting Feedback By Exercise Type](#adjusting-feedback-by-exercise-type) for details.
+
 Good feedback messages:
 
 - Are **short** (ideally 1–2 lines)
@@ -45,18 +50,17 @@ Good feedback messages:
 
 # Adjusting Feedback By Exercise Type
 
-> [!IMPORTANT]
-> EWB Culminating Exercises
-> - Should we give any CST feedback? Or should we just give some very generic “nice try” kind of message? Learners can still use hints.
-> - And should we add a message to the top of the culminating exercise letting learners know how it’s harder than the lab?
-
 Feedback tone and depth should match the **exercise type** and the learner’s stage in the course.
 
 | Exercise Type             | Feedback Style                                                                                                                                                                             |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Basic coding exercise** | Friendly and guiding. More direct feedback is acceptable, especially when introducing new concepts — including showing the correct answer if appropriate.                                  |
 | **Lab exercise**          | Still guiding, but less prescriptive. Feedback should encourage synthesis and reinforce prior concepts without giving away full solutions.                                                 |
-| **Culminating exercise**  | Custom failure messages are still required for every CST, but they should **almost never give away the correct answer**. Feedback should only identify the mistake or issue, not provide the fix. |
+| **Culminating exercise**  | In culminating exercises, CST feedback should be intentionally minimal to create an appropriate step up in difficulty from the lab. Instead of providing targeted, guiding messages, culminating exercise CSTs use a single generic feedback line:
+
+> “It looks like your code isn’t quite right. Try again or open a hint if you get stuck.”
+
+This approach shifts more responsibility to the learner, reinforces independent debugging skills, and mirrors real-world analytic workflows where detailed, line-by-line feedback is rarely available. Learners can still access more explicit guidance through the hint system — at a knowledge points (KP) cost — preserving support without reducing the challenge of the culminating assessment. |
 
 Think of it as a spectrum: direct and supportive early on, gradually shifting to subtle and reflective as learners build confidence and independence.
 
