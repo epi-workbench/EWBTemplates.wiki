@@ -16,6 +16,9 @@ If you haven't already done so, update the README file. Often, we wait until aft
 
 Each course repository includes a Course Overview block in the README. This content is copied directly into the learner-facing Course Overview page on EWB, so clarity and consistency are essential. Below is guidance for completing each section.
 
+> [!TIP]
+> - 2025-12-02: There is a [ChatGPT prompt template](/Users/bradcannell/Library/CloudStorage/GoogleDrive-brad.cannell@epi-workbench.com/My Drive/ChatGPT/Prompts/Courses/Prompt Template - README.txt) to help with completing the course overview section of the README.
+
 ### Overview (≤100 characters)
 
 Write a single, compact sentence that captures what the course is about at a glance. Think of this as the course’s tagline—short, clear, and focused.
