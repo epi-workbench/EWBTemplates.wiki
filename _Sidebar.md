@@ -6,8 +6,8 @@
 
 ## Course Creation
 
-- [[Creating New Courses]]
-- [[Creating GH Repositories]]
+- [[Creating New Courses]]   
+- [[Creating GH Repositories]]   
 
 ## Lesson Creation
 
